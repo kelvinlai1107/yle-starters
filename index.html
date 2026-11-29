@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<script>(function(){var V='1795175168431';try{var x=new XMLHttpRequest();x.open('GET','version.json?t='+Date.now(),true);x.onload=function(){try{var r=JSON.parse(x.responseText);if(r.v&&r.v!==V){var k='yle_reload_'+r.v;if(!sessionStorage.getItem(k)){sessionStorage.setItem(k,'1');location.replace(location.pathname+'?v='+r.v);}}}catch(e){}};x.send();}catch(e){}})();</script>
+<script>(function(){var V='1795923643168';try{var x=new XMLHttpRequest();x.open('GET','version.json?t='+Date.now(),true);x.onload=function(){try{var r=JSON.parse(x.responseText);if(r.v&&r.v!==V){var k='yle_reload_'+r.v;if(!sessionStorage.getItem(k)){sessionStorage.setItem(k,'1');location.replace(location.pathname+'?v='+r.v);}}}catch(e){}};x.send();}catch(e){}})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>YLE Starters 英語練習樂園</title>
@@ -151,7 +151,10 @@ table.rev tr.x td{background:#fff5f7}
 .hww{font-size:22px;font-weight:800;margin:2px 0;transition:filter .2s}
 .hww.blur{filter:blur(6px);user-select:none}
 .dots{font-size:20px;letter-spacing:3px;color:#d0c4ad}.dot.on{color:var(--green)}
-.rb.due{background:#ffe0e6;color:#c2184b}
+.rb.due{background:#ffe0e6;color:#c2184b}.bkbox{background:#fff;border:2px solid var(--line);border-radius:16px;padding:10px 14px;margin-top:14px}
+.bkbox summary{font-weight:800;cursor:pointer;font-size:17px}
+textarea.bk{width:100%;height:70px;font-size:12px;border:2px solid var(--line);border-radius:10px;padding:6px;font-family:monospace}
+.ghost.arm{background:var(--red);color:#fff}
 .note{background:#fff;border-radius:16px;padding:12px 16px;border:2px solid var(--line);font-family:"Noto Sans TC";font-size:15px;color:var(--soft);margin-top:18px;line-height:1.7}
 h2{margin:4px 0 6px;font-size:28px}
 .opts>*,.tf>*,.chips>*,.toolbar>*,.audio>*,.names>*,.bank>*,.tiles>*,.slots>*,.palette>*,.avs>*,.scene>*,.foot>*,.bars>*,.yn>*{margin:3px}
@@ -1009,8 +1012,6 @@ function _toPrimitive(t, e) { if ("object" != typeof t || !t) return t; var r; i
 function _slicedToArray(e, i) { return _iterableToArrayLimit(e, i) || _unsupportedIterableToArray(e, i) || _nonIterableRest(); }
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _iterableToArrayLimit(r, t) { var e = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (Array.isArray(r) && (null == e || e === ("undefined" != typeof Symbol && [][Symbol.iterator]) || e === []["@@iterator"])) return r; if (null != e) { var l, n, i, a, u = [], o = !0, f = !1; try { if (i = (e = e.call(r)).next, 0 === t) { if (Object(e) !== e) return; o = !1; } else for (; !(o = (l = i.call(e)).done) && (u.push(l.value), u.length !== t); o = !0); } catch (r) { f = !0, n = r; } finally { try { if (!o && null != e.return && (a = e.return(), Object(a) !== a)) return; } finally { if (f) throw n; } } return u; } }
-function _regenerator() { /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/babel/babel/blob/main/packages/babel-helpers/LICENSE */ var r, e, o = "function" == typeof Symbol ? Symbol : {}, n = o.iterator || "@@iterator", a = o.toStringTag || "@@toStringTag"; function i(o, n, a, i) { var u = n && n.prototype instanceof Generator ? n : Generator, f = Object.create(u.prototype); return _regeneratorDefine2(f, "_invoke", function (t, o, n) { var a, i, u, f = 0, p = n || [], y = !1, G = { p: 0, n: 0, v: r, a: l, f: l.bind(r, 4), d: function d(t, e) { return a = t, i = 0, u = r, G.n = e, c; } }; function l(t, o) { for (i = t, u = o, e = 0; !y && f && !n && e < p.length; e++) { var n, a = p[e], l = G.p, F = a[2]; t > 3 ? (n = F === o) && (u = a[(i = a[4]) ? 5 : (i = 3, 3)], a[4] = a[5] = r) : a[0] <= l && ((n = t < 2 && l < a[1]) ? (i = 0, G.v = o, G.n = a[1]) : l < F && (n = t < 3 || a[0] > o || o > F) && (a[4] = t, a[5] = o, G.n = F, i = 0)); } if (n || t > 1) return c; throw y = !0, o; } return function (n, p, F) { if (f > 1) throw TypeError("Generator is already running"); for (y && 1 === p && l(p, F), i = p, u = F; (e = i < 2 ? r : u) || !y;) { a || (i ? (i > 1 && (G.n = i < 3 ? -1 : u), l(i, u)) : G.v = u); try { if (f = 2, a) { if (i || (n = "next"), e = a[n]) { if (!(e = e.call(a, u))) throw TypeError("iterator result is not an object"); if (!e.done) return e; u = e.value, i < 2 && (i = 0); } else 1 === i && (e = a.return) && e.call(a), i < 2 && (u = TypeError("The iterator does not provide a '" + n + "' method"), i = 1); a = r; } else if ((e = (y = G.n < 0) ? u : t.call(o, G)) !== c) break; } catch (t) { a = r, i = 1, u = t; } finally { f = 1; } } return { value: e, done: y }; }; }(o, a, i), !0), f; } var c = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} e = Object.getPrototypeOf; var u = [][n] ? e(e([][n]())) : (_regeneratorDefine2(e = {}, n, function () { return this; }), e), f = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(u); function p(r) { return Object.setPrototypeOf ? Object.setPrototypeOf(r, GeneratorFunctionPrototype) : (r.__proto__ = GeneratorFunctionPrototype, _regeneratorDefine2(r, a, "GeneratorFunction")), r.prototype = Object.create(f), r; } return GeneratorFunction.prototype = GeneratorFunctionPrototype, _regeneratorDefine2(f, "constructor", GeneratorFunctionPrototype), _regeneratorDefine2(GeneratorFunctionPrototype, "constructor", GeneratorFunction), GeneratorFunction.displayName = "GeneratorFunction", _regeneratorDefine2(GeneratorFunctionPrototype, a, "GeneratorFunction"), _regeneratorDefine2(f), _regeneratorDefine2(f, a, "Generator"), _regeneratorDefine2(f, n, function () { return this; }), _regeneratorDefine2(f, "toString", function () { return "[object Generator]"; }), (_regenerator = function _regenerator() { return { w: i, m: p }; })(); }
-function _regeneratorDefine2(e, r, n, t) { var i = Object.defineProperty; try { i({}, "", {}); } catch (e) { i = 0; } _regeneratorDefine2 = function _regeneratorDefine(e, r, n, t) { function o(r, n) { _regeneratorDefine2(e, r, function (e) { return this._invoke(r, n, e); }); } r ? i ? i(e, r, { value: n, enumerable: !t, configurable: !t, writable: !t }) : e[r] = n : (o("next", 0), o("throw", 1), o("return", 2)); }, _regeneratorDefine2(e, r, n, t); }
 function _createForOfIteratorHelper(e, t) { var _n2 = "undefined" != typeof Symbol && e[Symbol.iterator] || e["@@iterator"]; if (!_n2) { if (Array.isArray(e) || (_n2 = _unsupportedIterableToArray(e)) || t && e && "number" == typeof e.length) { _n2 && (e = _n2); var o = 0, F = function F() {}; return { s: F, n: function n() { return o >= e.length ? { done: !0 } : { done: !1, value: e[o++] }; }, e: function e(r) { throw r; }, f: F }; } throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); } var a, u, i = !0; return { s: function s() { _n2 = _n2.call(e); }, n: function n() { i = !0; var r = _n2.next(); return r.done ? { done: !0 } : { value: r.value, done: i = !1 }; }, e: function e(r) { a = !0, u = r; }, f: function f() { try { i || null == _n2.return || _n2.return(); } finally { if (a) throw u; } } }; }
 function _toConsumableArray(a) { return _arrayWithoutHoles(a) || _iterableToArray(a) || _unsupportedIterableToArray(a) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -1018,6 +1019,8 @@ function _unsupportedIterableToArray(t, e) { if (t) { if ("string" == typeof t) 
 function _iterableToArray(r) { var e = "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (Array.isArray(r) && (null == e || e === ("undefined" != typeof Symbol && [][Symbol.iterator]) || e === []["@@iterator"])) return r; if (null != e) { for (var t, o = [], a = e.call(r); !(t = a.next()).done;) o.push(t.value); return o; } }
 function _arrayWithoutHoles(a) { if (Array.isArray(a)) return _arrayLikeToArray(a); }
 function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
+function _regenerator() { /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/babel/babel/blob/main/packages/babel-helpers/LICENSE */ var r, e, o = "function" == typeof Symbol ? Symbol : {}, n = o.iterator || "@@iterator", a = o.toStringTag || "@@toStringTag"; function i(o, n, a, i) { var u = n && n.prototype instanceof Generator ? n : Generator, f = Object.create(u.prototype); return _regeneratorDefine2(f, "_invoke", function (t, o, n) { var a, i, u, f = 0, p = n || [], y = !1, G = { p: 0, n: 0, v: r, a: l, f: l.bind(r, 4), d: function d(t, e) { return a = t, i = 0, u = r, G.n = e, c; } }; function l(t, o) { for (i = t, u = o, e = 0; !y && f && !n && e < p.length; e++) { var n, a = p[e], l = G.p, F = a[2]; t > 3 ? (n = F === o) && (u = a[(i = a[4]) ? 5 : (i = 3, 3)], a[4] = a[5] = r) : a[0] <= l && ((n = t < 2 && l < a[1]) ? (i = 0, G.v = o, G.n = a[1]) : l < F && (n = t < 3 || a[0] > o || o > F) && (a[4] = t, a[5] = o, G.n = F, i = 0)); } if (n || t > 1) return c; throw y = !0, o; } return function (n, p, F) { if (f > 1) throw TypeError("Generator is already running"); for (y && 1 === p && l(p, F), i = p, u = F; (e = i < 2 ? r : u) || !y;) { a || (i ? (i > 1 && (G.n = i < 3 ? -1 : u), l(i, u)) : G.v = u); try { if (f = 2, a) { if (i || (n = "next"), e = a[n]) { if (!(e = e.call(a, u))) throw TypeError("iterator result is not an object"); if (!e.done) return e; u = e.value, i < 2 && (i = 0); } else 1 === i && (e = a.return) && e.call(a), i < 2 && (u = TypeError("The iterator does not provide a '" + n + "' method"), i = 1); a = r; } else if ((e = (y = G.n < 0) ? u : t.call(o, G)) !== c) break; } catch (t) { a = r, i = 1, u = t; } finally { f = 1; } } return { value: e, done: y }; }; }(o, a, i), !0), f; } var c = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} e = Object.getPrototypeOf; var u = [][n] ? e(e([][n]())) : (_regeneratorDefine2(e = {}, n, function () { return this; }), e), f = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(u); function p(r) { return Object.setPrototypeOf ? Object.setPrototypeOf(r, GeneratorFunctionPrototype) : (r.__proto__ = GeneratorFunctionPrototype, _regeneratorDefine2(r, a, "GeneratorFunction")), r.prototype = Object.create(f), r; } return GeneratorFunction.prototype = GeneratorFunctionPrototype, _regeneratorDefine2(f, "constructor", GeneratorFunctionPrototype), _regeneratorDefine2(GeneratorFunctionPrototype, "constructor", GeneratorFunction), GeneratorFunction.displayName = "GeneratorFunction", _regeneratorDefine2(GeneratorFunctionPrototype, a, "GeneratorFunction"), _regeneratorDefine2(f), _regeneratorDefine2(f, a, "Generator"), _regeneratorDefine2(f, n, function () { return this; }), _regeneratorDefine2(f, "toString", function () { return "[object Generator]"; }), (_regenerator = function _regenerator() { return { w: i, m: p }; })(); }
+function _regeneratorDefine2(e, r, n, t) { var i = Object.defineProperty; try { i({}, "", {}); } catch (e) { i = 0; } _regeneratorDefine2 = function _regeneratorDefine(e, r, n, t) { function o(r, n) { _regeneratorDefine2(e, r, function (e) { return this._invoke(r, n, e); }); } r ? i ? i(e, r, { value: n, enumerable: !t, configurable: !t, writable: !t }) : e[r] = n : (o("next", 0), o("throw", 1), o("return", 2)); }, _regeneratorDefine2(e, r, n, t); }
 function asyncGeneratorStep(n, t, e, r, o, a, c) { try { var i = n[a](c), u = i.value; } catch (n) { return void e(n); } i.done ? t(u) : Promise.resolve(u).then(r, o); }
 function _asyncToGenerator(n) { return function () { var t = this, e = arguments; return new Promise(function (r, o) { var a = n.apply(t, e); function _next(n) { asyncGeneratorStep(a, r, o, _next, _throw, "next", n); } function _throw(n) { asyncGeneratorStep(a, r, o, _next, _throw, "throw", n); } _next(void 0); }); }; }
 /* ================== helpers ================== */
@@ -1150,58 +1153,261 @@ function updHeader() {
     }[cloud.state];
   }
 }
+/* ---- 本機儲存：localStorage + IndexedDB 雙重保存（任一個被清掉或寫不進去，另一個還在） ---- */
+var lsOK = true,
+  idbOK = false,
+  lastSaved = null;
+var IDB = {
+  db: null,
+  open() {
+    return new Promise(function (res) {
+      try {
+        if (!window.indexedDB) return res(null);
+        var r = indexedDB.open('yle_starters', 1);
+        r.onupgradeneeded = function () {
+          try {
+            r.result.createObjectStore('kv');
+          } catch (e) {}
+        };
+        r.onsuccess = function () {
+          IDB.db = r.result;
+          res(IDB.db);
+        };
+        r.onerror = function () {
+          return res(null);
+        };
+        r.onblocked = function () {
+          return res(null);
+        };
+      } catch (e) {
+        res(null);
+      }
+    });
+  },
+  get(k) {
+    return _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee() {
+      var db, _t;
+      return _regenerator().w(function (_context) {
+        while (1) switch (_context.n) {
+          case 0:
+            _t = IDB.db;
+            if (_t) {
+              _context.n = 2;
+              break;
+            }
+            _context.n = 1;
+            return IDB.open();
+          case 1:
+            _t = _context.v;
+          case 2:
+            db = _t;
+            if (db) {
+              _context.n = 3;
+              break;
+            }
+            return _context.a(2, null);
+          case 3:
+            return _context.a(2, new Promise(function (res) {
+              try {
+                var q = db.transaction('kv', 'readonly').objectStore('kv').get(k);
+                q.onsuccess = function () {
+                  return res(q.result || null);
+                };
+                q.onerror = function () {
+                  return res(null);
+                };
+              } catch (e) {
+                res(null);
+              }
+            }));
+        }
+      }, _callee);
+    }))();
+  },
+  set(k, v) {
+    return _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee2() {
+      var db, _t2;
+      return _regenerator().w(function (_context2) {
+        while (1) switch (_context2.n) {
+          case 0:
+            _t2 = IDB.db;
+            if (_t2) {
+              _context2.n = 2;
+              break;
+            }
+            _context2.n = 1;
+            return IDB.open();
+          case 1:
+            _t2 = _context2.v;
+          case 2:
+            db = _t2;
+            if (db) {
+              _context2.n = 3;
+              break;
+            }
+            return _context2.a(2, false);
+          case 3:
+            return _context2.a(2, new Promise(function (res) {
+              try {
+                var tx = db.transaction('kv', 'readwrite');
+                tx.objectStore('kv').put(v, k);
+                tx.oncomplete = function () {
+                  return res(true);
+                };
+                tx.onerror = function () {
+                  return res(false);
+                };
+                tx.onabort = function () {
+                  return res(false);
+                };
+              } catch (e) {
+                res(false);
+              }
+            }));
+        }
+      }, _callee2);
+    }))();
+  }
+};
+function saveLocal() {
+  P.savedAt = Date.now();
+  lastSaved = P.savedAt;
+  var txt = JSON.stringify(P);
+  try {
+    localStorage.setItem('yle_profiles', txt);
+    lsOK = localStorage.getItem('yle_profiles') === txt;
+  } catch (e) {
+    lsOK = false;
+  }
+  IDB.set('yle_profiles', txt).then(function (ok) {
+    idbOK = ok;
+    updStoreNote();
+  });
+  updStoreNote();
+}
+function loadLocalBackup() {
+  return _loadLocalBackup.apply(this, arguments);
+}
+function _loadLocalBackup() {
+  _loadLocalBackup = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee4() {
+    var txt, B, localEmpty;
+    return _regenerator().w(function (_context4) {
+      while (1) switch (_context4.n) {
+        case 0:
+          if (!lastSaved && P && P.savedAt) lastSaved = P.savedAt;
+          try {
+            if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
+          } catch (e) {}
+          _context4.n = 1;
+          return IDB.get('yle_profiles');
+        case 1:
+          txt = _context4.v;
+          if (txt) {
+            _context4.n = 2;
+            break;
+          }
+          if (P.order.length) saveLocal();
+          return _context4.a(2);
+        case 2:
+          idbOK = true;
+          B = null;
+          try {
+            B = JSON.parse(txt);
+          } catch (e) {}
+          if (!(!B || !B.profiles)) {
+            _context4.n = 3;
+            break;
+          }
+          return _context4.a(2);
+        case 3:
+          localEmpty = !P.order.length;
+          if (localEmpty || (B.savedAt || 0) > (P.savedAt || 0)) {
+            P = B;
+            P.order = P.order || Object.keys(P.profiles);
+            lastSaved = P.savedAt || null;
+            try {
+              localStorage.setItem('yle_profiles', JSON.stringify(P));
+            } catch (e) {
+              lsOK = false;
+            }
+            if (!P.profiles[curId]) curId = P.order[0] || null;
+            applyProfile();
+            if (onHomeScreen()) home();
+          } else if ((P.savedAt || 0) > (B.savedAt || 0)) saveLocal();
+          updStoreNote();
+        case 4:
+          return _context4.a(2);
+      }
+    }, _callee4);
+  }));
+  return _loadLocalBackup.apply(this, arguments);
+}
+function updStoreNote() {
+  var el = document.getElementById('storeNote');
+  if (el) el.replaceWith(storeNote());
+}
+function storeNote() {
+  var t = lastSaved ? new Date(lastSaved) : null;
+  var when = t ? t.getMonth() + 1 + '/' + t.getDate() + ' ' + String(t.getHours()).padStart(2, '0') + ':' + String(t.getMinutes()).padStart(2, '0') : '—';
+  var warn = !lsOK && !idbOK;
+  return h('div', {
+    id: 'storeNote',
+    class: 'sub zh',
+    style: 'text-align:center;margin-top:8px;' + (warn ? 'color:#c2184b;font-weight:700' : '')
+  }, warn ? '⚠️ 這台裝置無法儲存紀錄，請用下方「備份碼」保存！' : '💾 最後儲存：' + when + '（' + (lsOK ? '本機✓' : '本機✗') + ' ' + (idbOK ? '備援✓' : '備援…') + '）');
+}
 var writing = false,
   dirty = false;
 function save() {
   return _save.apply(this, arguments);
 }
 function _save() {
-  _save = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee2() {
-    var _t2;
-    return _regenerator().w(function (_context2) {
-      while (1) switch (_context2.p = _context2.n) {
+  _save = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee5() {
+    var _t4;
+    return _regenerator().w(function (_context5) {
+      while (1) switch (_context5.p = _context5.n) {
         case 0:
-          store.set('yle_profiles', P);
+          saveLocal();
           updHeader();
           if (cloud.ref) {
-            _context2.n = 1;
+            _context5.n = 1;
             break;
           }
-          return _context2.a(2);
+          return _context5.a(2);
         case 1:
           if (!writing) {
-            _context2.n = 2;
+            _context5.n = 2;
             break;
           }
           dirty = true;
-          return _context2.a(2);
+          return _context5.a(2);
         case 2:
           writing = true;
-          _context2.p = 3;
+          _context5.p = 3;
         case 4:
           dirty = false;
-          _context2.n = 5;
+          _context5.n = 5;
           return cloud.ref.set(JSON.parse(JSON.stringify(P)));
         case 5:
           if (dirty) {
-            _context2.n = 4;
+            _context5.n = 4;
             break;
           }
         case 6:
           cloud.state = 'synced';
-          _context2.n = 8;
+          _context5.n = 8;
           break;
         case 7:
-          _context2.p = 7;
-          _t2 = _context2.v;
+          _context5.p = 7;
+          _t4 = _context5.v;
           cloud.state = 'error';
         case 8:
           writing = false;
           updHeader();
         case 9:
-          return _context2.a(2);
+          return _context5.a(2);
       }
-    }, _callee2, null, [[3, 7]]);
+    }, _callee5, null, [[3, 7]]);
   }));
   return _save.apply(this, arguments);
 }
@@ -1262,48 +1468,48 @@ function initCloud() {
   return _initCloud.apply(this, arguments);
 }
 function _initCloud() {
-  _initCloud = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee3() {
-    var _yield$Promise$all, _yield$Promise$all2, db, user, uid, timer, first, _t3, _t4;
-    return _regenerator().w(function (_context3) {
-      while (1) switch (_context3.p = _context3.n) {
+  _initCloud = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee6() {
+    var _yield$Promise$all, _yield$Promise$all2, db, user, uid, timer, first, _t5, _t6;
+    return _regenerator().w(function (_context6) {
+      while (1) switch (_context6.p = _context6.n) {
         case 0:
           if (!(!window.claude || !window.claude.use)) {
-            _context3.n = 1;
+            _context6.n = 1;
             break;
           }
-          return _context3.a(2);
+          return _context6.a(2);
         case 1:
           cloud.state = 'loading';
           updHeader();
-          _context3.p = 2;
-          _context3.n = 3;
+          _context6.p = 2;
+          _context6.n = 3;
           return Promise.all([window.claude.use('db'), window.claude.use('user')]);
         case 3:
-          _yield$Promise$all = _context3.v;
+          _yield$Promise$all = _context6.v;
           _yield$Promise$all2 = _slicedToArray(_yield$Promise$all, 2);
           db = _yield$Promise$all2[0];
           user = _yield$Promise$all2[1];
           if (!user) {
-            _context3.n = 5;
+            _context6.n = 5;
             break;
           }
-          _context3.n = 4;
+          _context6.n = 4;
           return user.id();
         case 4:
-          _t3 = _context3.v;
-          _context3.n = 6;
+          _t5 = _context6.v;
+          _context6.n = 6;
           break;
         case 5:
-          _t3 = null;
+          _t5 = null;
         case 6:
-          uid = _t3;
+          uid = _t5;
           if (!(!db || !uid)) {
-            _context3.n = 7;
+            _context6.n = 7;
             break;
           }
           cloud.state = 'local';
           updHeader();
-          return _context3.a(2);
+          return _context6.a(2);
         case 7:
           cloud.db = db;
           cloud.ref = db.doc('data/users/' + uid + '/yle');
@@ -1328,7 +1534,7 @@ function _initCloud() {
                 first = false;
                 P = JSON.parse(JSON.stringify(d));
                 P.order = P.order || Object.keys(P.profiles);
-                store.set('yle_profiles', P);
+                saveLocal();
                 if (!P.profiles[curId]) curId = P.order[0] || null;
                 applyProfile();
                 if (onHomeScreen() || wasFirst && !prof()) home();
@@ -1343,17 +1549,17 @@ function _initCloud() {
             cloud.state = 'error';
             updHeader();
           });
-          _context3.n = 9;
+          _context6.n = 9;
           break;
         case 8:
-          _context3.p = 8;
-          _t4 = _context3.v;
+          _context6.p = 8;
+          _t6 = _context6.v;
           cloud.state = 'error';
           updHeader();
         case 9:
-          return _context3.a(2);
+          return _context6.a(2);
       }
-    }, _callee3, null, [[2, 8]]);
+    }, _callee6, null, [[2, 8]]);
   }));
   return _initCloud.apply(this, arguments);
 }
@@ -1963,10 +2169,10 @@ function sayP(_x, _x2) {
   return _sayP.apply(this, arguments);
 }
 function _sayP() {
-  _sayP = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee4(text, rateOverride) {
+  _sayP = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee7(text, rateOverride) {
     var tok, parts, i, seg;
-    return _regenerator().w(function (_context4) {
-      while (1) switch (_context4.n) {
+    return _regenerator().w(function (_context7) {
+      while (1) switch (_context7.n) {
         case 0:
           stopAll();
           tok = playTok;
@@ -1974,57 +2180,57 @@ function _sayP() {
           i = 0;
         case 1:
           if (!(i < parts.length)) {
-            _context4.n = 9;
+            _context7.n = 9;
             break;
           }
           if (!(tok !== playTok)) {
-            _context4.n = 2;
+            _context7.n = 2;
             break;
           }
-          return _context4.a(2);
+          return _context7.a(2);
         case 2:
           seg = parts[i].trim();
           if (seg) {
-            _context4.n = 3;
+            _context7.n = 3;
             break;
           }
-          return _context4.a(3, 8);
+          return _context7.a(3, 8);
         case 3:
           if (!AUDIO_MAP[seg]) {
-            _context4.n = 5;
+            _context7.n = 5;
             break;
           }
-          _context4.n = 4;
+          _context7.n = 4;
           return playClip(AUDIO_MAP[seg], clipRate(rateOverride));
         case 4:
-          _context4.n = 6;
+          _context7.n = 6;
           break;
         case 5:
-          _context4.n = 6;
+          _context7.n = 6;
           return ttsP(seg, rateOverride);
         case 6:
           if (!(tok !== playTok)) {
-            _context4.n = 7;
+            _context7.n = 7;
             break;
           }
-          return _context4.a(2);
+          return _context7.a(2);
         case 7:
           if (!(i < parts.length - 1)) {
-            _context4.n = 8;
+            _context7.n = 8;
             break;
           }
-          _context4.n = 8;
+          _context7.n = 8;
           return new Promise(function (r) {
             return setTimeout(r, 500);
           });
         case 8:
           i++;
-          _context4.n = 1;
+          _context7.n = 1;
           break;
         case 9:
-          return _context4.a(2);
+          return _context7.a(2);
       }
-    }, _callee4);
+    }, _callee7);
   }));
   return _sayP.apply(this, arguments);
 }
@@ -2844,72 +3050,72 @@ function runScript(steps, statusEl, onDone) {
       stopAll();
     }
   };
-  _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee() {
-    var _iterator, _step, st, left, _t;
-    return _regenerator().w(function (_context) {
-      while (1) switch (_context.p = _context.n) {
+  _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee3() {
+    var _iterator, _step, st, left, _t3;
+    return _regenerator().w(function (_context3) {
+      while (1) switch (_context3.p = _context3.n) {
         case 0:
           _iterator = _createForOfIteratorHelper(steps);
-          _context.p = 1;
+          _context3.p = 1;
           _iterator.s();
         case 2:
           if ((_step = _iterator.n()).done) {
-            _context.n = 10;
+            _context3.n = 10;
             break;
           }
           st = _step.value;
           if (alive()) {
-            _context.n = 3;
+            _context3.n = 3;
             break;
           }
-          return _context.a(2);
+          return _context3.a(2);
         case 3:
           if (!(st.say != null)) {
-            _context.n = 5;
+            _context3.n = 5;
             break;
           }
           statusEl.className = 'timer play';
           statusEl.textContent = st.label || '🎧 播放中…';
-          _context.n = 4;
+          _context3.n = 4;
           return speakP(st.say);
         case 4:
-          _context.n = 9;
+          _context3.n = 9;
           break;
         case 5:
           left = Math.max(1, Math.round(st.pause * PACE));
         case 6:
           if (!(left > 0)) {
-            _context.n = 9;
+            _context3.n = 9;
             break;
           }
           if (alive()) {
-            _context.n = 7;
+            _context3.n = 7;
             break;
           }
-          return _context.a(2);
+          return _context3.a(2);
         case 7:
           statusEl.className = 'timer wait' + (left <= 3 && st.answer ? ' hurry' : '');
           statusEl.textContent = (st.label || '✏️ 作答時間') + '　⏳ ' + left + ' 秒';
-          _context.n = 8;
+          _context3.n = 8;
           return sleep(1000);
         case 8:
           left--;
-          _context.n = 6;
+          _context3.n = 6;
           break;
         case 9:
-          _context.n = 2;
+          _context3.n = 2;
           break;
         case 10:
-          _context.n = 12;
+          _context3.n = 12;
           break;
         case 11:
-          _context.p = 11;
-          _t = _context.v;
-          _iterator.e(_t);
+          _context3.p = 11;
+          _t3 = _context3.v;
+          _iterator.e(_t3);
         case 12:
-          _context.p = 12;
+          _context3.p = 12;
           _iterator.f();
-          return _context.f(12);
+          return _context3.f(12);
         case 13:
           if (alive()) {
             statusEl.className = 'timer wait';
@@ -2917,9 +3123,9 @@ function runScript(steps, statusEl, onDone) {
             onDone();
           }
         case 14:
-          return _context.a(2);
+          return _context3.a(2);
       }
-    }, _callee, null, [[1, 11, 12, 13]]);
+    }, _callee3, null, [[1, 11, 12, 13]]);
   }))();
   return ctl;
 }
@@ -4495,7 +4701,82 @@ function kidScreen() {
     onclick: add
   }, '新增'))), h('div', {
     class: 'note'
-  }, cloud.ref ? '☁️ 紀錄（星星、模擬考紀錄、發音聲音、語速、聽力節奏）每個小孩分開存，並同步到你的 Claude 帳號：在別台裝置登入同一個帳號打開這個網址，就會看到一樣的紀錄。' : '💾 目前紀錄只存在這台裝置。登入 Claude 帳號後打開這個頁面，就會自動同步到雲端，換裝置也看得到。')));
+  }, cloud.ref ? '☁️ 紀錄（星星、模擬考紀錄、發音聲音、語速、聽力節奏）每個小孩分開存，並同步到你的 Claude 帳號：在別台裝置登入同一個帳號打開這個網址，就會看到一樣的紀錄。' : '💾 目前紀錄只存在這台裝置。登入 Claude 帳號後打開這個頁面，就會自動同步到雲端，換裝置也看得到。'), storeNote(), backupBox()));
+}
+function backupBox() {
+  var out = h('textarea', {
+    class: 'bk',
+    readonly: true,
+    placeholder: '按「產生備份碼」'
+  });
+  var inp = h('textarea', {
+    class: 'bk',
+    placeholder: '把備份碼貼在這裡'
+  });
+  var arm = false;
+  var restoreBtn = h('button', {
+    class: 'ghost',
+    onclick: function onclick() {
+      var B = null;
+      try {
+        B = JSON.parse(decodeURIComponent(escape(atob(inp.value.trim().replace(/^YLE1:/, '')))));
+      } catch (e) {}
+      if (!B || !B.profiles) {
+        toast('備份碼不正確', true);
+        return;
+      }
+      if (!arm) {
+        arm = true;
+        restoreBtn.textContent = '確定要覆蓋目前紀錄？再按一次';
+        restoreBtn.classList.add('arm');
+        return;
+      }
+      P = B;
+      P.order = P.order || Object.keys(P.profiles);
+      curId = P.order[0] || null;
+      store.set('yle_cur', curId);
+      save();
+      applyProfile();
+      toast('✅ 已還原');
+      kidScreen();
+    }
+  }, '♻️ 還原');
+  return h('details', {
+    class: 'bkbox'
+  }, h('summary', {
+    class: 'zh'
+  }, '💾 備份 / 還原紀錄'), h('div', {
+    class: 'sub zh',
+    style: 'margin:6px 0'
+  }, '產生一段備份碼，貼到 LINE 或備忘錄保存。紀錄不見或換裝置時，貼回來就能還原所有小孩的紀錄。'), h('div', {
+    class: 'toolbar'
+  }, h('button', {
+    class: 'ghost',
+    onclick: function onclick() {
+      out.value = 'YLE1:' + btoa(unescape(encodeURIComponent(JSON.stringify(P))));
+      try {
+        out.select();
+      } catch (e) {}
+    }
+  }, '📤 產生備份碼'), h('button', {
+    class: 'ghost',
+    onclick: function onclick() {
+      if (!out.value) return;
+      try {
+        out.select();
+        document.execCommand('copy');
+      } catch (e) {}
+      try {
+        navigator.clipboard && navigator.clipboard.writeText(out.value).catch(function () {});
+      } catch (e) {}
+      toast('已複製');
+    }
+  }, '📋 複製')), out, h('div', {
+    style: 'height:10px'
+  }), inp, h('div', {
+    class: 'toolbar',
+    style: 'margin-top:6px'
+  }, restoreBtn));
 }
 function showVocab(cat) {
   if (!VOCAB[cat]) cat = 'animals';
@@ -4632,6 +4913,7 @@ document.getElementById('kidBtn').onclick = kidScreen;
 });
 applyProfile();
 home();
+loadLocalBackup();
 initCloud();
 (function(){function p(n){try{twemoji.parse(n,{folder:'72x72',ext:'.png'})}catch(e){}}
 p(document.body);new MutationObserver(function(ms){ms.forEach(function(m){Array.prototype.forEach.call(m.addedNodes,function(n){if(n.nodeType===1&&n.tagName!=='SELECT'&&n.tagName!=='OPTION')p(n);else if(n.nodeType===3&&n.parentNode&&n.parentNode.tagName!=='OPTION')p(n.parentNode)})})}).observe(document.body,{childList:true,subtree:true,characterData:true});})();</script>
