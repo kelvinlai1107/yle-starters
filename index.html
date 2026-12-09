@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<script>(function(){var V='1796819237568';try{var x=new XMLHttpRequest();x.open('GET','version.json?t='+Date.now(),true);x.onload=function(){try{var r=JSON.parse(x.responseText);if(r.v&&r.v!==V){var k='yle_reload_'+r.v;if(!sessionStorage.getItem(k)){sessionStorage.setItem(k,'1');location.replace(location.pathname+'?v='+r.v);}}}catch(e){}};x.send();}catch(e){}})();</script>
+<script>(function(){var V='1796819474925';try{var x=new XMLHttpRequest();x.open('GET','version.json?t='+Date.now(),true);x.onload=function(){try{var r=JSON.parse(x.responseText);if(r.v&&r.v!==V){var k='yle_reload_'+r.v;if(!sessionStorage.getItem(k)){sessionStorage.setItem(k,'1');location.replace(location.pathname+'?v='+r.v);}}}catch(e){}};x.send();}catch(e){}})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>YLE Starters 英語練習樂園</title>
@@ -4572,13 +4572,11 @@ R.where = function (d) {
         btns.forEach(function (b, j) {
           if (choices[j] === d.pos) b.classList.add('right');else if (j === sel) b.classList.add('wrong');
         });
-        setTimeout(function () {
-          if (app.contains(stage)) say(ans);
-        }, 350);
       }
       return {
         got: ok ? 1 : 0,
         total: 1,
+        sayAfter: ans,
         review: [{
           q: q,
           your: sel == null ? '（未作答）' : choices[sel],
@@ -5088,7 +5086,7 @@ function startSession(title, items, mode, back, key) {
                   class: 'ansQ'
                 }, v.q.replace(/^.* (\(\d+\))$/, '$1') + '：') : null, h('b', {}, v.correct));
               })));
-              if (g.total === 1 && /^[a-z ]+$/i.test(wrongs[0].correct)) setTimeout(function () {
+              if (!g.sayAfter && g.total === 1 && /^[a-z ]+$/i.test(wrongs[0].correct)) setTimeout(function () {
                 if (app.contains(fb)) say(wrongs[0].correct);
               }, 300);
             }
@@ -5101,15 +5099,25 @@ function startSession(title, items, mode, back, key) {
               class: 'trans'
             }, h('b', {}, '📝 聽力原文：'), h('br'), r.transcript));
             btn.textContent = i < items.length - 1 ? '下一題 ➜' : '看成績 🏆';
+            // 答完要念的完整句子：念完才換下一題
+            var spoken = g.sayAfter ? new Promise(function (r) {
+              return setTimeout(r, 350);
+            }).then(function () {
+              return app.contains(btn) ? sayP(g.sayAfter) : null;
+            }) : Promise.resolve();
             if (perfect) {
               btn.style.visibility = 'hidden';
-              setTimeout(function () {
-                if (!advanced && app.contains(btn)) {
-                  advanced = true;
-                  i++;
-                  show();
-                }
-              }, 1300);
+              Promise.all([spoken, new Promise(function (r) {
+                return setTimeout(r, 1300);
+              })]).then(function () {
+                return setTimeout(function () {
+                  if (!advanced && app.contains(btn)) {
+                    advanced = true;
+                    i++;
+                    show();
+                  }
+                }, g.sayAfter ? 500 : 0);
+              });
             }
           } else if (!advanced) {
             advanced = true;
