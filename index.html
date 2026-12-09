@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<script>(function(){var V='1796819474925';try{var x=new XMLHttpRequest();x.open('GET','version.json?t='+Date.now(),true);x.onload=function(){try{var r=JSON.parse(x.responseText);if(r.v&&r.v!==V){var k='yle_reload_'+r.v;if(!sessionStorage.getItem(k)){sessionStorage.setItem(k,'1');location.replace(location.pathname+'?v='+r.v);}}}catch(e){}};x.send();}catch(e){}})();</script>
+<script>(function(){var V='1796819706402';try{var x=new XMLHttpRequest();x.open('GET','version.json?t='+Date.now(),true);x.onload=function(){try{var r=JSON.parse(x.responseText);if(r.v&&r.v!==V){var k='yle_reload_'+r.v;if(!sessionStorage.getItem(k)){sessionStorage.setItem(k,'1');location.replace(location.pathname+'?v='+r.v);}}}catch(e){}};x.send();}catch(e){}})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>YLE Starters 英語練習樂園</title>
@@ -165,6 +165,9 @@ textarea.bk{width:100%;height:70px;font-size:12px;border:2px solid var(--line);b
 .wa.p-behind{top:40%;left:62%;z-index:1;font-size:46px}.wa.p-in-front-of{top:76%;left:42%;font-size:64px;z-index:4}
 .wa.p-next-to{left:80%}.wa.p-between{left:50%}
 .opt.wopt{min-width:110px;min-height:72px;font-size:22px;font-weight:800;padding:6px 12px}.opt.wopt small{font-size:14px}
+.zy ruby{ruby-position:over;-webkit-ruby-position:before}
+.zy rt{font-size:.5em;color:#7a6aa8;font-weight:700;letter-spacing:0;font-family:"Noto Sans TC",sans-serif}
+.zhpic .zy{line-height:2}
 .note{background:#fff;border-radius:16px;padding:12px 16px;border:2px solid var(--line);font-family:"Noto Sans TC";font-size:15px;color:var(--soft);margin-top:18px;line-height:1.7}
 h2{margin:4px 0 6px;font-size:28px}
 .opts>*,.tf>*,.chips>*,.toolbar>*,.audio>*,.names>*,.bank>*,.tiles>*,.slots>*,.palette>*,.avs>*,.scene>*,.foot>*,.bars>*,.yn>*{margin:3px}
@@ -1019,16 +1022,16 @@ function _objectSpread(r) { for (var t = 1; t < arguments.length; t++) { var o =
 function _defineProperty(r, t, o) { return (t = _toPropertyKey(t)) in r ? Object.defineProperty(r, t, { value: o, enumerable: !0, configurable: !0, writable: !0 }) : r[t] = o, r; }
 function _toPropertyKey(r) { var o = _toPrimitive(r, "string"); return "symbol" == typeof o ? o : o + ""; }
 function _toPrimitive(t, e) { if ("object" != typeof t || !t) return t; var r; if ("undefined" != typeof Symbol && void 0 !== (r = t[Symbol.toPrimitive])) { var i = r.call(t, e || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === e ? String : Number)(t); }
-function _slicedToArray(e, i) { return _iterableToArrayLimit(e, i) || _unsupportedIterableToArray(e, i) || _nonIterableRest(); }
-function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-function _iterableToArrayLimit(r, t) { var e = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (Array.isArray(r) && (null == e || e === ("undefined" != typeof Symbol && [][Symbol.iterator]) || e === []["@@iterator"])) return r; if (null != e) { var l, n, i, a, u = [], o = !0, f = !1; try { if (i = (e = e.call(r)).next, 0 === t) { if (Object(e) !== e) return; o = !1; } else for (; !(o = (l = i.call(e)).done) && (u.push(l.value), u.length !== t); o = !0); } catch (r) { f = !0, n = r; } finally { try { if (!o && null != e.return && (a = e.return(), Object(a) !== a)) return; } finally { if (f) throw n; } } return u; } }
 function _createForOfIteratorHelper(e, t) { var _n2 = "undefined" != typeof Symbol && e[Symbol.iterator] || e["@@iterator"]; if (!_n2) { if (Array.isArray(e) || (_n2 = _unsupportedIterableToArray(e)) || t && e && "number" == typeof e.length) { _n2 && (e = _n2); var o = 0, F = function F() {}; return { s: F, n: function n() { return o >= e.length ? { done: !0 } : { done: !1, value: e[o++] }; }, e: function e(r) { throw r; }, f: F }; } throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); } var a, u, i = !0; return { s: function s() { _n2 = _n2.call(e); }, n: function n() { i = !0; var r = _n2.next(); return r.done ? { done: !0 } : { value: r.value, done: i = !1 }; }, e: function e(r) { a = !0, u = r; }, f: function f() { try { i || null == _n2.return || _n2.return(); } finally { if (a) throw u; } } }; }
 function _toConsumableArray(a) { return _arrayWithoutHoles(a) || _iterableToArray(a) || _unsupportedIterableToArray(a) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-function _unsupportedIterableToArray(t, e) { if (t) { if ("string" == typeof t) return _arrayLikeToArray(t, e); var o = {}.toString.call(t).slice(8, -1); return "Object" === o && t.constructor && (o = t.constructor.name), "Map" === o || "Set" === o ? Array.from(t) : "Arguments" === o || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(o) ? _arrayLikeToArray(t, e) : void 0; } }
 function _iterableToArray(r) { var e = "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (Array.isArray(r) && (null == e || e === ("undefined" != typeof Symbol && [][Symbol.iterator]) || e === []["@@iterator"])) return r; if (null != e) { for (var t, o = [], a = e.call(r); !(t = a.next()).done;) o.push(t.value); return o; } }
 function _arrayWithoutHoles(a) { if (Array.isArray(a)) return _arrayLikeToArray(a); }
+function _slicedToArray(e, i) { return _iterableToArrayLimit(e, i) || _unsupportedIterableToArray(e, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(t, e) { if (t) { if ("string" == typeof t) return _arrayLikeToArray(t, e); var o = {}.toString.call(t).slice(8, -1); return "Object" === o && t.constructor && (o = t.constructor.name), "Map" === o || "Set" === o ? Array.from(t) : "Arguments" === o || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(o) ? _arrayLikeToArray(t, e) : void 0; } }
 function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
+function _iterableToArrayLimit(r, t) { var e = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (Array.isArray(r) && (null == e || e === ("undefined" != typeof Symbol && [][Symbol.iterator]) || e === []["@@iterator"])) return r; if (null != e) { var l, n, i, a, u = [], o = !0, f = !1; try { if (i = (e = e.call(r)).next, 0 === t) { if (Object(e) !== e) return; o = !1; } else for (; !(o = (l = i.call(e)).done) && (u.push(l.value), u.length !== t); o = !0); } catch (r) { f = !0, n = r; } finally { try { if (!o && null != e.return && (a = e.return(), Object(a) !== a)) return; } finally { if (f) throw n; } } return u; } }
 function _regenerator() { /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/babel/babel/blob/main/packages/babel-helpers/LICENSE */ var r, e, o = "function" == typeof Symbol ? Symbol : {}, n = o.iterator || "@@iterator", a = o.toStringTag || "@@toStringTag"; function i(o, n, a, i) { var u = n && n.prototype instanceof Generator ? n : Generator, f = Object.create(u.prototype); return _regeneratorDefine2(f, "_invoke", function (t, o, n) { var a, i, u, f = 0, p = n || [], y = !1, G = { p: 0, n: 0, v: r, a: l, f: l.bind(r, 4), d: function d(t, e) { return a = t, i = 0, u = r, G.n = e, c; } }; function l(t, o) { for (i = t, u = o, e = 0; !y && f && !n && e < p.length; e++) { var n, a = p[e], l = G.p, F = a[2]; t > 3 ? (n = F === o) && (u = a[(i = a[4]) ? 5 : (i = 3, 3)], a[4] = a[5] = r) : a[0] <= l && ((n = t < 2 && l < a[1]) ? (i = 0, G.v = o, G.n = a[1]) : l < F && (n = t < 3 || a[0] > o || o > F) && (a[4] = t, a[5] = o, G.n = F, i = 0)); } if (n || t > 1) return c; throw y = !0, o; } return function (n, p, F) { if (f > 1) throw TypeError("Generator is already running"); for (y && 1 === p && l(p, F), i = p, u = F; (e = i < 2 ? r : u) || !y;) { a || (i ? (i > 1 && (G.n = i < 3 ? -1 : u), l(i, u)) : G.v = u); try { if (f = 2, a) { if (i || (n = "next"), e = a[n]) { if (!(e = e.call(a, u))) throw TypeError("iterator result is not an object"); if (!e.done) return e; u = e.value, i < 2 && (i = 0); } else 1 === i && (e = a.return) && e.call(a), i < 2 && (u = TypeError("The iterator does not provide a '" + n + "' method"), i = 1); a = r; } else if ((e = (y = G.n < 0) ? u : t.call(o, G)) !== c) break; } catch (t) { a = r, i = 1, u = t; } finally { f = 1; } } return { value: e, done: y }; }; }(o, a, i), !0), f; } var c = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} e = Object.getPrototypeOf; var u = [][n] ? e(e([][n]())) : (_regeneratorDefine2(e = {}, n, function () { return this; }), e), f = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(u); function p(r) { return Object.setPrototypeOf ? Object.setPrototypeOf(r, GeneratorFunctionPrototype) : (r.__proto__ = GeneratorFunctionPrototype, _regeneratorDefine2(r, a, "GeneratorFunction")), r.prototype = Object.create(f), r; } return GeneratorFunction.prototype = GeneratorFunctionPrototype, _regeneratorDefine2(f, "constructor", GeneratorFunctionPrototype), _regeneratorDefine2(GeneratorFunctionPrototype, "constructor", GeneratorFunction), GeneratorFunction.displayName = "GeneratorFunction", _regeneratorDefine2(GeneratorFunctionPrototype, a, "GeneratorFunction"), _regeneratorDefine2(f), _regeneratorDefine2(f, a, "Generator"), _regeneratorDefine2(f, n, function () { return this; }), _regeneratorDefine2(f, "toString", function () { return "[object Generator]"; }), (_regenerator = function _regenerator() { return { w: i, m: p }; })(); }
 function _regeneratorDefine2(e, r, n, t) { var i = Object.defineProperty; try { i({}, "", {}); } catch (e) { i = 0; } _regeneratorDefine2 = function _regeneratorDefine(e, r, n, t) { function o(r, n) { _regeneratorDefine2(e, r, function (e) { return this._invoke(r, n, e); }); } r ? i ? i(e, r, { value: n, enumerable: !t, configurable: !t, writable: !t }) : e[r] = n : (o("next", 0), o("throw", 1), o("return", 2)); }, _regeneratorDefine2(e, r, n, t); }
 function asyncGeneratorStep(n, t, e, r, o, a, c) { try { var i = n[a](c), u = i.value; } catch (n) { return void e(n); } i.done ? t(u) : Promise.resolve(u).then(r, o); }
@@ -2773,6 +2776,474 @@ var VOCAB = {
     w: [['house', '🏠', '房子'], ['bed', '🛏️', '床'], ['bath', '🛁', '浴缸'], ['sofa', '🛋️', '沙發'], ['lamp', '💡', '燈'], ['phone', '📱', '電話'], ['TV', '📺', '電視'], ['tree', '🌳', '樹'], ['flower', '🌸', '花'], ['sun', '☀️', '太陽'], ['beach', '🏖️', '海灘'], ['sea', '🌊', '海'], ['shell', '🐚', '貝殼'], ['street', '🛣️', '街道'], ['park', '🏞️', '公園']]
   }
 };
+/* 注音：小一還不太認得國字，中文都加上注音（ruby） */
+var ZHUYIN = {
+  "貓": [["貓", "ㄇㄠ"]],
+  "狗": [["狗", "ㄍㄡˇ"]],
+  "鳥": [["鳥", "ㄋㄧㄠˇ"]],
+  "魚": [["魚", "ㄩˊ"]],
+  "馬": [["馬", "ㄇㄚˇ"]],
+  "牛": [["牛", "ㄋㄧㄡˊ"]],
+  "鴨子": [["鴨", "ㄧㄚ"], ["子", "ㄗ˙"]],
+  "青蛙": [["青", "ㄑㄧㄥ"], ["蛙", "ㄨㄚ"]],
+  "山羊": [["山", "ㄕㄢ"], ["羊", "ㄧㄤˊ"]],
+  "綿羊": [["綿", "ㄇㄧㄢˊ"], ["羊", "ㄧㄤˊ"]],
+  "雞": [["雞", "ㄐㄧ"]],
+  "蜘蛛": [["蜘", "ㄓ"], ["蛛", "ㄓㄨ"]],
+  "蛇": [["蛇", "ㄕㄜˊ"]],
+  "老虎": [["老", "ㄌㄠˇ"], ["虎", "ㄏㄨˇ"]],
+  "猴子": [["猴", "ㄏㄡˊ"], ["子", "ㄗ˙"]],
+  "大象": [["大", "ㄉㄚˋ"], ["象", "ㄒㄧㄤˋ"]],
+  "長頸鹿": [["長", "ㄔㄤˊ"], ["頸", "ㄐㄧㄥˇ"], ["鹿", "ㄌㄨˋ"]],
+  "蜥蜴": [["蜥", "ㄒㄧ"], ["蜴", "ㄧˋ"]],
+  "老鼠": [["老", "ㄌㄠˇ"], ["鼠", "ㄕㄨˇ"]],
+  "鱷魚": [["鱷", "ㄜˋ"], ["魚", "ㄩˊ"]],
+  "河馬": [["河", "ㄏㄜˊ"], ["馬", "ㄇㄚˇ"]],
+  "斑馬": [["斑", "ㄅㄢ"], ["馬", "ㄇㄚˇ"]],
+  "驢子": [["驢", "ㄌㄩˊ"], ["子", "ㄗ˙"]],
+  "水母": [["水", "ㄕㄨㄟˇ"], ["母", "ㄇㄨˇ"]],
+  "北極熊": [["北", "ㄅㄟˇ"], ["極", "ㄐㄧˊ"], ["熊", "ㄒㄩㄥˊ"]],
+  "蜜蜂": [["蜜", "ㄇㄧˋ"], ["蜂", "ㄈㄥ"]],
+  "熊": [["熊", "ㄒㄩㄥˊ"]],
+  "動物": [["動", "ㄉㄨㄥˋ"], ["物", "ㄨˋ"]],
+  "寵物": [["寵", "ㄔㄨㄥˇ"], ["物", "ㄨˋ"]],
+  "尾巴": [["尾", "ㄨㄟˇ"], ["巴", "ㄅㄚ˙"]],
+  "動物園": [["動", "ㄉㄨㄥˋ"], ["物", "ㄨˋ"], ["園", "ㄩㄢˊ"]],
+  "蘋果": [["蘋", "ㄆㄧㄥˊ"], ["果", "ㄍㄨㄛˇ"]],
+  "香蕉": [["香", "ㄒㄧㄤ"], ["蕉", "ㄐㄧㄠ"]],
+  "柳橙": [["柳", "ㄌㄧㄡˇ"], ["橙", "ㄔㄥˊ"]],
+  "梨子": [["梨", "ㄌㄧˊ"], ["子", "ㄗ˙"]],
+  "葡萄": [["葡", "ㄆㄨˊ"], ["萄", "ㄊㄠˊ"]],
+  "檸檬": [["檸", "ㄋㄧㄥˊ"], ["檬", "ㄇㄥˊ"]],
+  "芒果": [["芒", "ㄇㄤˊ"], ["果", "ㄍㄨㄛˇ"]],
+  "西瓜": [["西", "ㄒㄧ"], ["瓜", "ㄍㄨㄚ"]],
+  "鳳梨": [["鳳", "ㄈㄥˋ"], ["梨", "ㄌㄧˊ"]],
+  "椰子": [["椰", "ㄧㄝ"], ["子", "ㄗ˙"]],
+  "紅蘿蔔": [["紅", "ㄏㄨㄥˊ"], ["蘿", "ㄌㄨㄛˊ"], ["蔔", "ㄅㄛˊ"]],
+  "馬鈴薯": [["馬", "ㄇㄚˇ"], ["鈴", "ㄌㄧㄥˊ"], ["薯", "ㄕㄨˇ"]],
+  "番茄": [["番", "ㄈㄢ"], ["茄", "ㄑㄧㄝˊ"]],
+  "洋蔥": [["洋", "ㄧㄤˊ"], ["蔥", "ㄘㄨㄥ"]],
+  "蛋": [["蛋", "ㄉㄢˋ"]],
+  "麵包": [["麵", "ㄇㄧㄢˋ"], ["包", "ㄅㄠ"]],
+  "蛋糕": [["蛋", "ㄉㄢˋ"], ["糕", "ㄍㄠ"]],
+  "冰淇淋": [["冰", "ㄅㄧㄥ"], ["淇", "ㄑㄧˊ"], ["淋", "ㄌㄧㄣˊ"]],
+  "巧克力": [["巧", "ㄑㄧㄠˇ"], ["克", "ㄎㄜˋ"], ["力", "ㄌㄧˋ"]],
+  "漢堡": [["漢", "ㄏㄢˋ"], ["堡", "ㄅㄠˇ"]],
+  "薯條": [["薯", "ㄕㄨˇ"], ["條", "ㄊㄧㄠˊ"]],
+  "香腸": [["香", "ㄒㄧㄤ"], ["腸", "ㄔㄤˊ"]],
+  "米飯": [["米", "ㄇㄧˇ"], ["飯", "ㄈㄢˋ"]],
+  "牛奶": [["牛", "ㄋㄧㄡˊ"], ["奶", "ㄋㄞˇ"]],
+  "果汁": [["果", "ㄍㄨㄛˇ"], ["汁", "ㄓ"]],
+  "水": [["水", "ㄕㄨㄟˇ"]],
+  "奇異果": [["奇", "ㄑㄧˊ"], ["異", "ㄧˋ"], ["果", "ㄍㄨㄛˇ"]],
+  "肉": [["肉", "ㄖㄡˋ"]],
+  "糖果": [["糖", "ㄊㄤˊ"], ["果", "ㄍㄨㄛˇ"]],
+  "水果": [["水", "ㄕㄨㄟˇ"], ["果", "ㄍㄨㄛˇ"]],
+  "豆子": [["豆", "ㄉㄡˋ"], ["子", "ㄗ˙"]],
+  "豌豆": [["豌", "ㄨㄢ"], ["豆", "ㄉㄡˋ"]],
+  "早餐": [["早", "ㄗㄠˇ"], ["餐", "ㄘㄢ"]],
+  "午餐": [["午", "ㄨˇ"], ["餐", "ㄘㄢ"]],
+  "晚餐": [["晚", "ㄨㄢˇ"], ["餐", "ㄘㄢ"]],
+  "薯條（美式）": [["薯", "ㄕㄨˇ"], ["條", "ㄊㄧㄠˊ"], ["（", ""], ["美", "ㄇㄟˇ"], ["式", "ㄕˋ"], ["）", ""]],
+  "檸檬汽水": [["檸", "ㄋㄧㄥˊ"], ["檬", "ㄇㄥˊ"], ["汽", "ㄑㄧˋ"], ["水", "ㄕㄨㄟˇ"]],
+  "萊姆": [["萊", "ㄌㄞˊ"], ["姆", "ㄇㄨˇ"]],
+  "肉丸": [["肉", "ㄖㄡˋ"], ["丸", "ㄨㄢˊ"]],
+  "派": [["派", "ㄆㄞˋ"]],
+  "糖果（美式）": [["糖", "ㄊㄤˊ"], ["果", "ㄍㄨㄛˇ"], ["（", ""], ["美", "ㄇㄟˇ"], ["式", "ㄕˋ"], ["）", ""]],
+  "食物": [["食", "ㄕˊ"], ["物", "ㄨˋ"]],
+  "葡萄（一顆）": [["葡", "ㄆㄨˊ"], ["萄", "ㄊㄠˊ"], ["（", ""], ["一", "ㄧ"], ["顆", "ㄎㄜ"], ["）", ""]],
+  "紅色": [["紅", "ㄏㄨㄥˊ"], ["色", "ㄙㄜˋ"]],
+  "藍色": [["藍", "ㄌㄢˊ"], ["色", "ㄙㄜˋ"]],
+  "綠色": [["綠", "ㄌㄩˋ"], ["色", "ㄙㄜˋ"]],
+  "黃色": [["黃", "ㄏㄨㄤˊ"], ["色", "ㄙㄜˋ"]],
+  "橘色": [["橘", "ㄐㄩˊ"], ["色", "ㄙㄜˋ"]],
+  "粉紅色": [["粉", "ㄈㄣˇ"], ["紅", "ㄏㄨㄥˊ"], ["色", "ㄙㄜˋ"]],
+  "紫色": [["紫", "ㄗˇ"], ["色", "ㄙㄜˋ"]],
+  "咖啡色": [["咖", "ㄎㄚ"], ["啡", "ㄈㄟ"], ["色", "ㄙㄜˋ"]],
+  "灰色": [["灰", "ㄏㄨㄟ"], ["色", "ㄙㄜˋ"]],
+  "黑色": [["黑", "ㄏㄟ"], ["色", "ㄙㄜˋ"]],
+  "白色": [["白", "ㄅㄞˊ"], ["色", "ㄙㄜˋ"]],
+  "灰色（美式）": [["灰", "ㄏㄨㄟ"], ["色", "ㄙㄜˋ"], ["（", ""], ["美", "ㄇㄟˇ"], ["式", "ㄕˋ"], ["）", ""]],
+  "1": [["1", ""]],
+  "2": [["2", ""]],
+  "3": [["3", ""]],
+  "4": [["4", ""]],
+  "5": [["5", ""]],
+  "6": [["6", ""]],
+  "7": [["7", ""]],
+  "8": [["8", ""]],
+  "9": [["9", ""]],
+  "10": [["10", ""]],
+  "11": [["11", ""]],
+  "12": [["12", ""]],
+  "13": [["13", ""]],
+  "14": [["14", ""]],
+  "15": [["15", ""]],
+  "16": [["16", ""]],
+  "17": [["17", ""]],
+  "18": [["18", ""]],
+  "19": [["19", ""]],
+  "20": [["20", ""]],
+  "眼睛": [["眼", "ㄧㄢˇ"], ["睛", "ㄐㄧㄥ"]],
+  "耳朵": [["耳", "ㄦˇ"], ["朵", "ㄉㄨㄛˇ"]],
+  "鼻子": [["鼻", "ㄅㄧˊ"], ["子", "ㄗ˙"]],
+  "嘴巴": [["嘴", "ㄗㄨㄟˇ"], ["巴", "ㄅㄚ"]],
+  "手": [["手", "ㄕㄡˇ"]],
+  "手臂": [["手", "ㄕㄡˇ"], ["臂", "ㄅㄧˋ"]],
+  "腿": [["腿", "ㄊㄨㄟˇ"]],
+  "腳": [["腳", "ㄐㄧㄠˇ"]],
+  "頭髮": [["頭", "ㄊㄡˊ"], ["髮", "ㄈㄚˋ"]],
+  "臉": [["臉", "ㄌㄧㄢˇ"]],
+  "頭": [["頭", "ㄊㄡˊ"]],
+  "身體": [["身", "ㄕㄣ"], ["體", "ㄊㄧˇ"]],
+  "T恤": [["T", ""], ["恤", "ㄒㄩˋ"]],
+  "襯衫": [["襯", "ㄔㄣˋ"], ["衫", "ㄕㄢ"]],
+  "洋裝": [["洋", "ㄧㄤˊ"], ["裝", "ㄓㄨㄤ"]],
+  "牛仔褲": [["牛", "ㄋㄧㄡˊ"], ["仔", "ㄗㄞˇ"], ["褲", "ㄎㄨˋ"]],
+  "外套": [["外", "ㄨㄞˋ"], ["套", "ㄊㄠˋ"]],
+  "鞋子": [["鞋", "ㄒㄧㄝˊ"], ["子", "ㄗ˙"]],
+  "襪子": [["襪", "ㄨㄚˋ"], ["子", "ㄗ˙"]],
+  "帽子": [["帽", "ㄇㄠˋ"], ["子", "ㄗ˙"]],
+  "鴨舌帽": [["鴨", "ㄧㄚ"], ["舌", "ㄕㄜˊ"], ["帽", "ㄇㄠˋ"]],
+  "眼鏡": [["眼", "ㄧㄢˇ"], ["鏡", "ㄐㄧㄥˋ"]],
+  "包包": [["包", "ㄅㄠ"], ["包", "ㄅㄠ"]],
+  "手錶": [["手", "ㄕㄡˇ"], ["錶", "ㄅㄧㄠˇ"]],
+  "短褲": [["短", "ㄉㄨㄢˇ"], ["褲", "ㄎㄨˋ"]],
+  "棒球帽": [["棒", "ㄅㄤˋ"], ["球", "ㄑㄧㄡˊ"], ["帽", "ㄇㄠˋ"]],
+  "靴子": [["靴", "ㄒㄩㄝ"], ["子", "ㄗ˙"]],
+  "衣服": [["衣", "ㄧ"], ["服", "ㄈㄨˊ"]],
+  "手提包": [["手", "ㄕㄡˇ"], ["提", "ㄊㄧˊ"], ["包", "ㄅㄠ"]],
+  "裙子": [["裙", "ㄑㄩㄣˊ"], ["子", "ㄗ˙"]],
+  "長褲": [["長", "ㄔㄤˊ"], ["褲", "ㄎㄨˋ"]],
+  "媽媽": [["媽", "ㄇㄚ"], ["媽", "ㄇㄚ"]],
+  "爸爸": [["爸", "ㄅㄚˋ"], ["爸", "ㄅㄚˋ"]],
+  "嬰兒": [["嬰", "ㄧㄥ"], ["兒", "ㄦˊ"]],
+  "哥哥/弟弟": [["哥", "ㄍㄜ"], ["哥", "ㄍㄜ"], ["/", ""], ["弟", "ㄉㄧˋ"], ["弟", "ㄉㄧ˙"]],
+  "姊姊/妹妹": [["姊", "ㄗˇ"], ["姊", "ㄗˇ"], ["/", ""], ["妹", "ㄇㄟˋ"], ["妹", "ㄇㄟˋ"]],
+  "奶奶/外婆": [["奶", "ㄋㄞˇ"], ["奶", "ㄋㄞˇ"], ["/", ""], ["外", "ㄨㄞˋ"], ["婆", "ㄆㄛˊ"]],
+  "爺爺/外公": [["爺", "ㄧㄝˊ"], ["爺", "ㄧㄝˊ"], ["/", ""], ["外", "ㄨㄞˋ"], ["公", "ㄍㄨㄥ"]],
+  "男孩": [["男", "ㄋㄢˊ"], ["孩", "ㄏㄞˊ"]],
+  "女孩": [["女", "ㄋㄩˇ"], ["孩", "ㄏㄞˊ"]],
+  "男人": [["男", "ㄋㄢˊ"], ["人", "ㄖㄣˊ"]],
+  "女人": [["女", "ㄋㄩˇ"], ["人", "ㄖㄣˊ"]],
+  "老師": [["老", "ㄌㄠˇ"], ["師", "ㄕ"]],
+  "朋友": [["朋", "ㄆㄥˊ"], ["友", "ㄧㄡˇ"]],
+  "堂表兄弟姊妹": [["堂", "ㄊㄤˊ"], ["表", "ㄅㄧㄠˇ"], ["兄", "ㄒㄩㄥ"], ["弟", "ㄉㄧˋ"], ["姊", "ㄗˇ"], ["妹", "ㄇㄟˋ"]],
+  "父親": [["父", "ㄈㄨˋ"], ["親", "ㄑㄧㄣ"]],
+  "母親": [["母", "ㄇㄨˇ"], ["親", "ㄑㄧㄣ"]],
+  "小孩": [["小", "ㄒㄧㄠˇ"], ["孩", "ㄏㄞˊ"]],
+  "小孩（一個）": [["小", "ㄒㄧㄠˇ"], ["孩", "ㄏㄞˊ"], ["（", ""], ["一", "ㄧ"], ["個", "ㄍㄜˋ"], ["）", ""]],
+  "小孩們": [["小", "ㄒㄧㄠˇ"], ["孩", "ㄏㄞˊ"], ["們", "ㄇㄣ˙"]],
+  "人（一個）": [["人", "ㄖㄣˊ"], ["（", ""], ["一", "ㄧ"], ["個", "ㄍㄜˋ"], ["）", ""]],
+  "人們": [["人", "ㄖㄣˊ"], ["們", "ㄇㄣ˙"]],
+  "奶奶／外婆": [["奶", "ㄋㄞˇ"], ["奶", "ㄋㄞˇ"], ["／", ""], ["外", "ㄨㄞˋ"], ["婆", "ㄆㄛˊ"]],
+  "爺爺／外公": [["爺", "ㄧㄝˊ"], ["爺", "ㄧㄝˊ"], ["／", ""], ["外", "ㄨㄞˋ"], ["公", "ㄍㄨㄥ"]],
+  "家庭": [["家", "ㄐㄧㄚ"], ["庭", "ㄊㄧㄥˊ"]],
+  "球": [["球", "ㄑㄧㄡˊ"]],
+  "娃娃": [["娃", "ㄨㄚˊ"], ["娃", "ㄨㄚˊ"]],
+  "風箏": [["風", "ㄈㄥ"], ["箏", "ㄓㄥ"]],
+  "機器人": [["機", "ㄐㄧ"], ["器", "ㄑㄧˋ"], ["人", "ㄖㄣˊ"]],
+  "火車": [["火", "ㄏㄨㄛˇ"], ["車", "ㄔㄜ"]],
+  "汽車": [["汽", "ㄑㄧˋ"], ["車", "ㄔㄜ"]],
+  "腳踏車": [["腳", "ㄐㄧㄠˇ"], ["踏", "ㄊㄚˋ"], ["車", "ㄔㄜ"]],
+  "船": [["船", "ㄔㄨㄢˊ"]],
+  "飛機": [["飛", "ㄈㄟ"], ["機", "ㄐㄧ"]],
+  "泰迪熊": [["泰", "ㄊㄞˋ"], ["迪", "ㄉㄧˊ"], ["熊", "ㄒㄩㄥˊ"]],
+  "氣球": [["氣", "ㄑㄧˋ"], ["球", "ㄑㄧㄡˊ"]],
+  "吉他": [["吉", "ㄐㄧˊ"], ["他", "ㄊㄚ"]],
+  "鋼琴": [["鋼", "ㄍㄤ"], ["琴", "ㄑㄧㄣˊ"]],
+  "棒球": [["棒", "ㄅㄤˋ"], ["球", "ㄑㄧㄡˊ"]],
+  "籃球": [["籃", "ㄌㄢˊ"], ["球", "ㄑㄧㄡˊ"]],
+  "網球": [["網", "ㄨㄤˇ"], ["球", "ㄑㄧㄡˊ"]],
+  "遊戲": [["遊", "ㄧㄡˊ"], ["戲", "ㄒㄧˋ"]],
+  "怪獸": [["怪", "ㄍㄨㄞˋ"], ["獸", "ㄕㄡˋ"]],
+  "外星人": [["外", "ㄨㄞˋ"], ["星", "ㄒㄧㄥ"], ["人", "ㄖㄣˊ"]],
+  "曲棍球": [["曲", "ㄑㄩ"], ["棍", "ㄍㄨㄣˋ"], ["球", "ㄑㄧㄡˊ"]],
+  "羽毛球": [["羽", "ㄩˇ"], ["毛", "ㄇㄠˊ"], ["球", "ㄑㄧㄡˊ"]],
+  "桌球": [["桌", "ㄓㄨㄛ"], ["球", "ㄑㄧㄡˊ"]],
+  "球棒": [["球", "ㄑㄧㄡˊ"], ["棒", "ㄅㄤˋ"]],
+  "桌遊": [["桌", "ㄓㄨㄛ"], ["遊", "ㄧㄡˊ"]],
+  "滑板": [["滑", "ㄏㄨㄚˊ"], ["板", "ㄅㄢˇ"]],
+  "玩滑板": [["玩", "ㄨㄢˊ"], ["滑", "ㄏㄨㄚˊ"], ["板", "ㄅㄢˇ"]],
+  "足球": [["足", "ㄗㄨˊ"], ["球", "ㄑㄧㄡˊ"]],
+  "足球（美式）": [["足", "ㄗㄨˊ"], ["球", "ㄑㄧㄡˊ"], ["（", ""], ["美", "ㄇㄟˇ"], ["式", "ㄕˋ"], ["）", ""]],
+  "運動": [["運", "ㄩㄣˋ"], ["動", "ㄉㄨㄥˋ"]],
+  "網球拍": [["網", "ㄨㄤˇ"], ["球", "ㄑㄧㄡˊ"], ["拍", "ㄆㄞ"]],
+  "嗜好": [["嗜", "ㄕˋ"], ["好", "ㄏㄠˋ"]],
+  "音樂": [["音", "ㄧㄣ"], ["樂", "ㄌㄜˋ"]],
+  "歌": [["歌", "ㄍㄜ"]],
+  "故事": [["故", "ㄍㄨˋ"], ["事", "ㄕˋ"]],
+  "照片": [["照", "ㄓㄠˋ"], ["片", "ㄆㄧㄢ"]],
+  "釣魚": [["釣", "ㄉㄧㄠˋ"], ["魚", "ㄩˊ"]],
+  "玩具": [["玩", "ㄨㄢˊ"], ["具", "ㄐㄩˋ"]],
+  "書": [["書", "ㄕㄨ"]],
+  "原子筆": [["原", "ㄩㄢˊ"], ["子", "ㄗ˙"], ["筆", "ㄅㄧˇ"]],
+  "鉛筆": [["鉛", "ㄑㄧㄢ"], ["筆", "ㄅㄧˇ"]],
+  "尺": [["尺", "ㄔˇ"]],
+  "蠟筆": [["蠟", "ㄌㄚˋ"], ["筆", "ㄅㄧˇ"]],
+  "書包": [["書", "ㄕㄨ"], ["包", "ㄅㄠ"]],
+  "紙": [["紙", "ㄓˇ"]],
+  "電腦": [["電", "ㄉㄧㄢˋ"], ["腦", "ㄋㄠˇ"]],
+  "椅子": [["椅", "ㄧˇ"], ["子", "ㄗ˙"]],
+  "時鐘": [["時", "ㄕˊ"], ["鐘", "ㄓㄨㄥ"]],
+  "門": [["門", "ㄇㄣˊ"]],
+  "窗戶": [["窗", "ㄔㄨㄤ"], ["戶", "ㄏㄨˋ"]],
+  "圖畫": [["圖", "ㄊㄨˊ"], ["畫", "ㄏㄨㄚˋ"]],
+  "學校": [["學", "ㄒㄩㄝˊ"], ["校", "ㄒㄧㄠˋ"]],
+  "教室": [["教", "ㄐㄧㄠˋ"], ["室", "ㄕˋ"]],
+  "班級": [["班", "ㄅㄢ"], ["級", "ㄐㄧˊ"]],
+  "同學": [["同", "ㄊㄨㄥˊ"], ["學", "ㄒㄩㄝˊ"]],
+  "課": [["課", "ㄎㄜˋ"]],
+  "黑板": [["黑", "ㄏㄟ"], ["板", "ㄅㄢˇ"]],
+  "書桌": [["書", "ㄕㄨ"], ["桌", "ㄓㄨㄛ"]],
+  "橡皮擦": [["橡", "ㄒㄧㄤˋ"], ["皮", "ㄆㄧˊ"], ["擦", "ㄘㄚ"]],
+  "橡皮擦（英式）": [["橡", "ㄒㄧㄤˋ"], ["皮", "ㄆㄧˊ"], ["擦", "ㄘㄚ"], ["（", ""], ["英", "ㄧㄥ"], ["式", "ㄕˋ"], ["）", ""]],
+  "字母表": [["字", "ㄗˋ"], ["母", "ㄇㄨˇ"], ["表", "ㄅㄧㄠˇ"]],
+  "字母": [["字", "ㄗˋ"], ["母", "ㄇㄨˇ"]],
+  "單字": [["單", "ㄉㄢ"], ["字", "ㄗˋ"]],
+  "句子": [["句", "ㄐㄩˋ"], ["子", "ㄗ˙"]],
+  "問題": [["問", "ㄨㄣˋ"], ["題", "ㄊㄧˊ"]],
+  "答案": [["答", "ㄉㄚˊ"], ["案", "ㄢˋ"]],
+  "例子": [["例", "ㄌㄧˋ"], ["子", "ㄗ˙"]],
+  "頁": [["頁", "ㄧㄝˋ"]],
+  "線": [["線", "ㄒㄧㄢˋ"]],
+  "部分": [["部", "ㄅㄨˋ"], ["分", "ㄈㄣˋ"]],
+  "海報": [["海", "ㄏㄞˇ"], ["報", "ㄅㄠˋ"]],
+  "平板電腦": [["平", "ㄆㄧㄥˊ"], ["板", "ㄅㄢˇ"], ["電", "ㄉㄧㄢˋ"], ["腦", "ㄋㄠˇ"]],
+  "鍵盤": [["鍵", "ㄐㄧㄢˋ"], ["盤", "ㄆㄢˊ"]],
+  "滑鼠": [["滑", "ㄏㄨㄚˊ"], ["鼠", "ㄕㄨˇ"]],
+  "打勾": [["打", "ㄉㄚˇ"], ["勾", "ㄍㄡ"]],
+  "打叉": [["打", "ㄉㄚˇ"], ["叉", "ㄔㄚ"]],
+  "遊樂場": [["遊", "ㄧㄡˊ"], ["樂", "ㄌㄜˋ"], ["場", "ㄔㄤˇ"]],
+  "英文": [["英", "ㄧㄥ"], ["文", "ㄨㄣˊ"]],
+  "數字": [["數", "ㄕㄨˋ"], ["字", "ㄗˋ"]],
+  "圖畫（素描）": [["圖", "ㄊㄨˊ"], ["畫", "ㄏㄨㄚˋ"], ["（", ""], ["素", "ㄙㄨˋ"], ["描", "ㄇㄧㄠˊ"], ["）", ""]],
+  "畫作": [["畫", "ㄏㄨㄚˋ"], ["作", "ㄗㄨㄛˋ"]],
+  "名字": [["名", "ㄇㄧㄥˊ"], ["字", "ㄗˋ"]],
+  "東西": [["東", "ㄉㄨㄥ"], ["西", "ㄒㄧ˙"]],
+  "房子": [["房", "ㄈㄤˊ"], ["子", "ㄗ˙"]],
+  "床": [["床", "ㄔㄨㄤˊ"]],
+  "浴缸": [["浴", "ㄩˋ"], ["缸", "ㄍㄤ"]],
+  "沙發": [["沙", "ㄕㄚ"], ["發", "ㄈㄚ"]],
+  "燈": [["燈", "ㄉㄥ"]],
+  "電話": [["電", "ㄉㄧㄢˋ"], ["話", "ㄏㄨㄚˋ"]],
+  "電視": [["電", "ㄉㄧㄢˋ"], ["視", "ㄕˋ"]],
+  "樹": [["樹", "ㄕㄨˋ"]],
+  "花": [["花", "ㄏㄨㄚ"]],
+  "太陽": [["太", "ㄊㄞˋ"], ["陽", "ㄧㄤˊ"]],
+  "海灘": [["海", "ㄏㄞˇ"], ["灘", "ㄊㄢ"]],
+  "海": [["海", "ㄏㄞˇ"]],
+  "貝殼": [["貝", "ㄅㄟˋ"], ["殼", "ㄎㄜˊ"]],
+  "街道": [["街", "ㄐㄧㄝ"], ["道", "ㄉㄠˋ"]],
+  "公園": [["公", "ㄍㄨㄥ"], ["園", "ㄩㄢˊ"]],
+  "鏡子": [["鏡", "ㄐㄧㄥˋ"], ["子", "ㄗ˙"]],
+  "花園": [["花", "ㄏㄨㄚ"], ["園", "ㄩㄢˊ"]],
+  "盒子": [["盒", "ㄏㄜˊ"], ["子", "ㄗ˙"]],
+  "相機": [["相", "ㄒㄧㄤ"], ["機", "ㄐㄧ"]],
+  "收音機": [["收", "ㄕㄡ"], ["音", "ㄧㄣ"], ["機", "ㄐㄧ"]],
+  "書櫃": [["書", "ㄕㄨ"], ["櫃", "ㄍㄨㄟˋ"]],
+  "沙子": [["沙", "ㄕㄚ"], ["子", "ㄗ˙"]],
+  "公車": [["公", "ㄍㄨㄥ"], ["車", "ㄔㄜ"]],
+  "機車": [["機", "ㄐㄧ"], ["車", "ㄔㄜ"]],
+  "直升機": [["直", "ㄓˊ"], ["升", "ㄕㄥ"], ["機", "ㄐㄧ"]],
+  "卡車": [["卡", "ㄎㄚˇ"], ["車", "ㄔㄜ"]],
+  "大船": [["大", "ㄉㄚˋ"], ["船", "ㄔㄨㄢˊ"]],
+  "卡車（美式）": [["卡", "ㄎㄚˇ"], ["車", "ㄔㄜ"], ["（", ""], ["美", "ㄇㄟˇ"], ["式", "ㄕˋ"], ["）", ""]],
+  "開車": [["開", "ㄎㄞ"], ["車", "ㄔㄜ"]],
+  "跑": [["跑", "ㄆㄠˇ"]],
+  "游泳": [["游", "ㄧㄡˊ"], ["泳", "ㄩㄥˇ"]],
+  "唱歌": [["唱", "ㄔㄤˋ"], ["歌", "ㄍㄜ"]],
+  "跳舞": [["跳", "ㄊㄧㄠˋ"], ["舞", "ㄨˇ"]],
+  "睡覺": [["睡", "ㄕㄨㄟˋ"], ["覺", "ㄐㄧㄠˋ"]],
+  "吃": [["吃", "ㄔ"]],
+  "喝": [["喝", "ㄏㄜ"]],
+  "騎": [["騎", "ㄑㄧˊ"]],
+  "寫": [["寫", "ㄒㄧㄝˇ"]],
+  "畫畫": [["畫", "ㄏㄨㄚˋ"], ["畫", "ㄏㄨㄚˋ"]],
+  "讀": [["讀", "ㄉㄨˊ"]],
+  "拍手": [["拍", "ㄆㄞ"], ["手", "ㄕㄡˇ"]],
+  "微笑": [["微", "ㄨㄟ"], ["笑", "ㄒㄧㄠˋ"]],
+  "踢": [["踢", "ㄊㄧ"]],
+  "走路": [["走", "ㄗㄡˇ"], ["路", "ㄌㄨˋ"]],
+  "跳": [["跳", "ㄊㄧㄠˋ"]],
+  "揮手": [["揮", "ㄏㄨㄟ"], ["手", "ㄕㄡˇ"]],
+  "接住": [["接", "ㄐㄧㄝ"], ["住", "ㄓㄨˋ"]],
+  "丟": [["丟", "ㄉㄧㄡ"]],
+  "彈跳（球）": [["彈", "ㄊㄢˊ"], ["跳", "ㄊㄧㄠˋ"], ["（", ""], ["球", "ㄑㄧㄡˊ"], ["）", ""]],
+  "打": [["打", "ㄉㄚˇ"]],
+  "飛": [["飛", "ㄈㄟ"]],
+  "聽": [["聽", "ㄊㄧㄥ"]],
+  "看": [["看", "ㄎㄢˋ"]],
+  "看見": [["看", "ㄎㄢˋ"], ["見", "ㄐㄧㄢˋ"]],
+  "說": [["說", "ㄕㄨㄛ"]],
+  "說話": [["說", "ㄕㄨㄛ"], ["話", "ㄏㄨㄚˋ"]],
+  "告訴": [["告", "ㄍㄠˋ"], ["訴", "ㄙㄨˋ"]],
+  "問": [["問", "ㄨㄣˋ"]],
+  "回答": [["回", "ㄏㄨㄟˊ"], ["答", "ㄉㄚˊ"]],
+  "學習": [["學", "ㄒㄩㄝˊ"], ["習", "ㄒㄧˊ"]],
+  "知道": [["知", "ㄓ"], ["道", "ㄉㄠˋ"]],
+  "了解": [["了", "ㄌㄧㄠˇ"], ["解", "ㄐㄧㄝˇ"]],
+  "拼字": [["拼", "ㄆㄧㄣ"], ["字", "ㄗˋ"]],
+  "數數": [["數", "ㄕㄨˇ"], ["數", "ㄕㄨˋ"]],
+  "加": [["加", "ㄐㄧㄚ"]],
+  "畫": [["畫", "ㄏㄨㄚˋ"]],
+  "著色": [["著", "ㄓㄨㄛˊ"], ["色", "ㄙㄜˋ"]],
+  "指": [["指", "ㄓˇ"]],
+  "選擇": [["選", "ㄒㄩㄢˇ"], ["擇", "ㄗㄜˊ"]],
+  "完成": [["完", "ㄨㄢˊ"], ["成", "ㄔㄥˊ"]],
+  "找到": [["找", "ㄓㄠˇ"], ["到", "ㄉㄠˋ"]],
+  "給": [["給", "ㄍㄟˇ"]],
+  "拿著": [["拿", "ㄋㄚˊ"], ["著", "ㄓㄜ˙"]],
+  "撿起來": [["撿", "ㄐㄧㄢˇ"], ["起", "ㄑㄧˇ"], ["來", "ㄌㄞˊ"]],
+  "放": [["放", "ㄈㄤˋ"]],
+  "給…看": [["給", "ㄍㄟˇ"], ["…", ""], ["看", "ㄎㄢˋ"]],
+  "打開": [["打", "ㄉㄚˇ"], ["開", "ㄎㄞ"]],
+  "關上": [["關", "ㄍㄨㄢ"], ["上", "ㄕㄤˋ"]],
+  "開始": [["開", "ㄎㄞ"], ["始", "ㄕˇ"]],
+  "停止": [["停", "ㄊㄧㄥˊ"], ["止", "ㄓˇ"]],
+  "結束": [["結", "ㄐㄧㄝˊ"], ["束", "ㄕㄨˋ"]],
+  "試試看": [["試", "ㄕˋ"], ["試", "ㄕˋ"], ["看", "ㄎㄢˋ"]],
+  "來": [["來", "ㄌㄞˊ"]],
+  "去": [["去", "ㄑㄩˋ"]],
+  "坐": [["坐", "ㄗㄨㄛˋ"]],
+  "站": [["站", "ㄓㄢˋ"]],
+  "穿；戴": [["穿", "ㄔㄨㄢ"], ["；", ""], ["戴", "ㄉㄞˋ"]],
+  "做": [["做", "ㄗㄨㄛˋ"]],
+  "玩": [["玩", "ㄨㄢˊ"]],
+  "喜歡": [["喜", "ㄒㄧˇ"], ["歡", "ㄏㄨㄢ"]],
+  "愛": [["愛", "ㄞˋ"]],
+  "想要": [["想", "ㄒㄧㄤˇ"], ["要", "ㄧㄠˋ"]],
+  "想要（禮貌）": [["想", "ㄒㄧㄤˇ"], ["要", "ㄧㄠˋ"], ["（", ""], ["禮", "ㄌㄧˇ"], ["貌", "ㄇㄠˋ"], ["）", ""]],
+  "享受": [["享", "ㄒㄧㄤˇ"], ["受", "ㄕㄡˋ"]],
+  "住": [["住", "ㄓㄨˋ"]],
+  "上床睡覺": [["上", "ㄕㄤˋ"], ["床", "ㄔㄨㄤˊ"], ["睡", "ㄕㄨㄟˋ"], ["覺", "ㄐㄧㄠˋ"]],
+  "去睡覺": [["去", "ㄑㄩˋ"], ["睡", "ㄕㄨㄟˋ"], ["覺", "ㄐㄧㄠˋ"]],
+  "拍照": [["拍", "ㄆㄞ"], ["照", "ㄓㄠˋ"]],
+  "拿到；得到": [["拿", "ㄋㄚˊ"], ["到", "ㄉㄠˋ"], ["；", ""], ["得", "ㄉㄜˊ"], ["到", "ㄉㄠˋ"]],
+  "看著": [["看", "ㄎㄢˋ"], ["著", "ㄓㄜ˙"]],
+  "擁有": [["擁", "ㄩㄥ"], ["有", "ㄧㄡˇ"]],
+  "公寓（美式）": [["公", "ㄍㄨㄥ"], ["寓", "ㄩˋ"], ["（", ""], ["美", "ㄇㄟˇ"], ["式", "ㄕˋ"], ["）", ""]],
+  "公寓（英式）": [["公", "ㄍㄨㄥ"], ["寓", "ㄩˋ"], ["（", ""], ["英", "ㄧㄥ"], ["式", "ㄕˋ"], ["）", ""]],
+  "廚房": [["廚", "ㄔㄨˊ"], ["房", "ㄈㄤˊ"]],
+  "浴室": [["浴", "ㄩˋ"], ["室", "ㄕˋ"]],
+  "臥室": [["臥", "ㄨㄛˋ"], ["室", "ㄕˋ"]],
+  "餐廳": [["餐", "ㄘㄢ"], ["廳", "ㄊㄧㄥ"]],
+  "客廳": [["客", "ㄎㄜˋ"], ["廳", "ㄊㄧㄥ"]],
+  "走廊": [["走", "ㄗㄡˇ"], ["廊", "ㄌㄤˊ"]],
+  "扶手椅": [["扶", "ㄈㄨˊ"], ["手", "ㄕㄡˇ"], ["椅", "ㄧˇ"]],
+  "櫥櫃": [["櫥", "ㄔㄨˊ"], ["櫃", "ㄍㄨㄟˋ"]],
+  "墊子": [["墊", "ㄉㄧㄢˋ"], ["子", "ㄗ˙"]],
+  "地毯": [["地", "ㄉㄧˋ"], ["毯", "ㄊㄢˇ"]],
+  "地板": [["地", "ㄉㄧˋ"], ["板", "ㄅㄢˇ"]],
+  "牆": [["牆", "ㄑㄧㄤˊ"]],
+  "桌子": [["桌", "ㄓㄨㄛ"], ["子", "ㄗ˙"]],
+  "房間": [["房", "ㄈㄤˊ"], ["間", "ㄐㄧㄢ"]],
+  "家": [["家", "ㄐㄧㄚ"]],
+  "商店": [["商", "ㄕㄤ"], ["店", "ㄉㄧㄢˋ"]],
+  "商店（美式）": [["商", "ㄕㄤ"], ["店", "ㄉㄧㄢˋ"], ["（", ""], ["美", "ㄇㄟˇ"], ["式", "ㄕˋ"], ["）", ""]],
+  "書店": [["書", "ㄕㄨ"], ["店", "ㄉㄧㄢˋ"]],
+  "早上": [["早", "ㄗㄠˇ"], ["上", "ㄕㄤˋ"]],
+  "下午": [["下", "ㄒㄧㄚˋ"], ["午", "ㄨˇ"]],
+  "傍晚": [["傍", "ㄅㄤˋ"], ["晚", "ㄨㄢˇ"]],
+  "晚上": [["晚", "ㄨㄢˇ"], ["上", "ㄕㄤˋ"]],
+  "白天；一天": [["白", "ㄅㄞˊ"], ["天", "ㄊㄧㄢ"], ["；", ""], ["一", "ㄧ"], ["天", "ㄊㄧㄢ"]],
+  "今天": [["今", "ㄐㄧㄣ"], ["天", "ㄊㄧㄢ"]],
+  "年": [["年", "ㄋㄧㄢˊ"]],
+  "生日": [["生", "ㄕㄥ"], ["日", "ㄖˋ"]],
+  "快樂的": [["快", "ㄎㄨㄞˋ"], ["樂", "ㄌㄜˋ"], ["的", "ㄉㄜ˙"]],
+  "難過的": [["難", "ㄋㄢˊ"], ["過", "ㄍㄨㄛˋ"], ["的", "ㄉㄜ˙"]],
+  "生氣的": [["生", "ㄕㄥ"], ["氣", "ㄑㄧˋ"], ["的", "ㄉㄜ˙"]],
+  "可怕的": [["可", "ㄎㄜˇ"], ["怕", "ㄆㄚˋ"], ["的", "ㄉㄜ˙"]],
+  "傻傻的": [["傻", "ㄕㄚˇ"], ["傻", "ㄕㄚˇ"], ["的", "ㄉㄜ˙"]],
+  "好笑的": [["好", "ㄏㄠˇ"], ["笑", "ㄒㄧㄠˋ"], ["的", "ㄉㄜ˙"]],
+  "很酷的": [["很", "ㄏㄣˇ"], ["酷", "ㄎㄨˋ"], ["的", "ㄉㄜ˙"]],
+  "太棒的": [["太", "ㄊㄞˋ"], ["棒", "ㄅㄤˋ"], ["的", "ㄉㄜ˙"]],
+  "很棒的": [["很", "ㄏㄣˇ"], ["棒", "ㄅㄤˋ"], ["的", "ㄉㄜ˙"]],
+  "好的": [["好", "ㄏㄠˇ"], ["的", "ㄉㄜ˙"]],
+  "好的；不錯的": [["好", "ㄏㄠˇ"], ["的", "ㄉㄜ˙"], ["；", ""], ["不", "ㄅㄨˋ"], ["錯", "ㄘㄨㄛˋ"], ["的", "ㄉㄜ˙"]],
+  "好玩的": [["好", "ㄏㄠˇ"], ["玩", "ㄨㄢˊ"], ["的", "ㄉㄜ˙"]],
+  "美麗的": [["美", "ㄇㄟˇ"], ["麗", "ㄌㄧˋ"], ["的", "ㄉㄜ˙"]],
+  "醜的": [["醜", "ㄔㄡˇ"], ["的", "ㄉㄜ˙"]],
+  "大的": [["大", "ㄉㄚˋ"], ["的", "ㄉㄜ˙"]],
+  "小的": [["小", "ㄒㄧㄠˇ"], ["的", "ㄉㄜ˙"]],
+  "長的": [["長", "ㄔㄤˊ"], ["的", "ㄉㄜ˙"]],
+  "短的": [["短", "ㄉㄨㄢˇ"], ["的", "ㄉㄜ˙"]],
+  "新的": [["新", "ㄒㄧㄣ"], ["的", "ㄉㄜ˙"]],
+  "舊的；老的": [["舊", "ㄐㄧㄡˋ"], ["的", "ㄉㄜ˙"], ["；", ""], ["老", "ㄌㄠˇ"], ["的", "ㄉㄜ˙"]],
+  "年輕的": [["年", "ㄋㄧㄢˊ"], ["輕", "ㄑㄧㄥ"], ["的", "ㄉㄜ˙"]],
+  "乾淨的": [["乾", "ㄍㄢ"], ["淨", "ㄐㄧㄥˋ"], ["的", "ㄉㄜ˙"]],
+  "髒的": [["髒", "ㄗㄤ"], ["的", "ㄉㄜ˙"]],
+  "打開的": [["打", "ㄉㄚˇ"], ["開", "ㄎㄞ"], ["的", "ㄉㄜ˙"]],
+  "關著的": [["關", "ㄍㄨㄢ"], ["著", "ㄓㄜ˙"], ["的", "ㄉㄜ˙"]],
+  "正確的": [["正", "ㄓㄥˋ"], ["確", "ㄑㄩㄝˋ"], ["的", "ㄉㄜ˙"]],
+  "對的": [["對", "ㄉㄨㄟˋ"], ["的", "ㄉㄜ˙"]],
+  "兩個一樣的": [["兩", "ㄌㄧㄤˇ"], ["個", "ㄍㄜˋ"], ["一", "ㄧ"], ["樣", "ㄧㄤˋ"], ["的", "ㄉㄜ˙"]],
+  "最喜歡的": [["最", "ㄗㄨㄟˋ"], ["喜", "ㄒㄧˇ"], ["歡", "ㄏㄨㄢ"], ["的", "ㄉㄜ˙"]],
+  "在…上面": [["在", "ㄗㄞˋ"], ["…", ""], ["上", "ㄕㄤˋ"], ["面", "ㄇㄧㄢˋ"]],
+  "在…下面": [["在", "ㄗㄞˋ"], ["…", ""], ["下", "ㄒㄧㄚˋ"], ["面", "ㄇㄧㄢˋ"]],
+  "在…裡面": [["在", "ㄗㄞˋ"], ["…", ""], ["裡", "ㄌㄧˇ"], ["面", "ㄇㄧㄢˋ"]],
+  "在…後面": [["在", "ㄗㄞˋ"], ["…", ""], ["後", "ㄏㄡˋ"], ["面", "ㄇㄧㄢˋ"]],
+  "在…前面": [["在", "ㄗㄞˋ"], ["…", ""], ["前", "ㄑㄧㄢˊ"], ["面", "ㄇㄧㄢˋ"]],
+  "在…旁邊": [["在", "ㄗㄞˋ"], ["…", ""], ["旁", "ㄆㄤˊ"], ["邊", "ㄅㄧㄢ"]],
+  "在…中間": [["在", "ㄗㄞˋ"], ["…", ""], ["中", "ㄓㄨㄥ"], ["間", "ㄐㄧㄢ"]],
+  "哈囉": [["哈", "ㄏㄚ"], ["囉", "ㄌㄨㄛ"]],
+  "嗨": [["嗨", "ㄏㄞ"]],
+  "再見": [["再", "ㄗㄞˋ"], ["見", "ㄐㄧㄢˋ"]],
+  "掰掰": [["掰", "ㄅㄞ"], ["掰", "ㄅㄞ"]],
+  "待會見": [["待", "ㄉㄞˋ"], ["會", "ㄏㄨㄟˇ"], ["見", "ㄐㄧㄢˋ"]],
+  "謝謝你": [["謝", "ㄒㄧㄝˋ"], ["謝", "ㄒㄧㄝˋ"], ["你", "ㄋㄧˇ"]],
+  "謝謝": [["謝", "ㄒㄧㄝˋ"], ["謝", "ㄒㄧㄝˋ"]],
+  "請": [["請", "ㄑㄧㄥˇ"]],
+  "對不起": [["對", "ㄉㄨㄟˋ"], ["不", "ㄅㄨˋ"], ["起", "ㄑㄧˇ"]],
+  "請再說一次": [["請", "ㄑㄧㄥˇ"], ["再", "ㄗㄞˋ"], ["說", "ㄕㄨㄛ"], ["一", "ㄧ"], ["次", "ㄘˋ"]],
+  "是": [["是", "ㄕˋ"]],
+  "不是": [["不", "ㄅㄨˋ"], ["是", "ㄕˋ"]],
+  "好": [["好", "ㄏㄠˇ"]],
+  "做得好": [["做", "ㄗㄨㄛˋ"], ["得", "ㄉㄜ˙"], ["好", "ㄏㄠˇ"]],
+  "我也是": [["我", "ㄨㄛˇ"], ["也", "ㄧㄝˇ"], ["是", "ㄕˋ"]],
+  "別擔心": [["別", "ㄅㄧㄝˊ"], ["擔", "ㄉㄢ"], ["心", "ㄒㄧㄣ"]],
+  "天哪（糟糕）": [["天", "ㄊㄧㄢ"], ["哪", "ㄋㄚˇ"], ["（", ""], ["糟", "ㄗㄠ"], ["糕", "ㄍㄠ"], ["）", ""]],
+  "萬歲": [["萬", "ㄨㄢˋ"], ["歲", "ㄙㄨㄟˋ"]],
+  "哇": [["哇", "ㄨㄚ˙"]],
+  "太好了": [["太", "ㄊㄞˋ"], ["好", "ㄏㄠˇ"], ["了", "ㄌㄜ˙"]],
+  "真的嗎": [["真", "ㄓㄣ"], ["的", "ㄉㄜ˙"], ["嗎", "ㄇㄚ˙"]],
+  "再一次": [["再", "ㄗㄞˋ"], ["一", "ㄧ"], ["次", "ㄘˋ"]],
+  "這裡": [["這", "ㄓㄜˋ"], ["裡", "ㄌㄧˇ"]],
+  "那裡": [["那", "ㄋㄚˋ"], ["裡", "ㄌㄧˇ"]],
+  "現在": [["現", "ㄒㄧㄢˋ"], ["在", "ㄗㄞˋ"]],
+  "非常": [["非", "ㄈㄟ"], ["常", "ㄔㄤˊ"]],
+  "也；太": [["也", "ㄧㄝˇ"], ["；", ""], ["太", "ㄊㄞˋ"]],
+  "我們一起…吧": [["我", "ㄨㄛˇ"], ["們", "ㄇㄣ˙"], ["一", "ㄧ"], ["起", "ㄑㄧˇ"], ["…", ""], ["吧", "ㄅㄚ˙"]],
+  "我的（東西）": [["我", "ㄨㄛˇ"], ["的", "ㄉㄜ˙"], ["（", ""], ["東", "ㄉㄨㄥ"], ["西", "ㄒㄧ˙"], ["）", ""]],
+  "你的（東西）": [["你", "ㄋㄧˇ"], ["的", "ㄉㄜ˙"], ["（", ""], ["東", "ㄉㄨㄥ"], ["西", "ㄒㄧ˙"], ["）", ""]],
+  "我們的": [["我", "ㄨㄛˇ"], ["們", "ㄇㄣ˙"], ["的", "ㄉㄜ˙"]],
+  "她的": [["她", "ㄊㄚ"], ["的", "ㄉㄜ˙"]],
+  "他們的": [["他", "ㄊㄚ"], ["們", "ㄇㄣ˙"], ["的", "ㄉㄜ˙"]],
+  "誰的": [["誰", "ㄕㄨㄟˊ"], ["的", "ㄉㄜ˙"]],
+  "小姐（稱呼女老師）": [["小", "ㄒㄧㄠˇ"], ["姐", "ㄐㄧㄝˇ"], ["（", ""], ["稱", "ㄔㄥ"], ["呼", "ㄏㄨ"], ["女", "ㄋㄩˇ"], ["老", "ㄌㄠˇ"], ["師", "ㄕ"], ["）", ""]],
+  "先生": [["先", "ㄒㄧㄢ"], ["生", "ㄕㄥ"]],
+  "太太": [["太", "ㄊㄞˋ"], ["太", "ㄊㄞˋ"]],
+  "很多": [["很", "ㄏㄣˇ"], ["多", "ㄉㄨㄛ"]],
+  "很多的": [["很", "ㄏㄣˇ"], ["多", "ㄉㄨㄛ"], ["的", "ㄉㄜ˙"]],
+  "從…來": [["從", "ㄘㄨㄥˊ"], ["…", ""], ["來", "ㄌㄞˊ"]],
+  "關於": [["關", "ㄍㄨㄢ"], ["於", "ㄩˊ"]],
+  "不": [["不", "ㄅㄨˋ"]],
+  "然後": [["然", "ㄖㄢˊ"], ["後", "ㄏㄡˋ"]],
+  "那些": [["那", "ㄋㄚˋ"], ["些", "ㄒㄧㄝ"]],
+  "這些": [["這", "ㄓㄜˋ"], ["些", "ㄒㄧㄝ"]]
+};
+function zhRuby(str) {
+  var r = ZHUYIN[str];
+  if (!r) return document.createTextNode(str);
+  return h('span', {
+    class: 'zy'
+  }, r.map(function (_ref2) {
+    var _ref3 = _slicedToArray(_ref2, 2),
+      c = _ref3[0],
+      z = _ref3[1];
+    return z ? h('ruby', {}, c, h('rp', {}, '('), h('rt', {}, z), h('rp', {}, ')')) : c;
+  }));
+}
 function pic(it, size) {
   if (it[3]) return h('span', {
     class: 'sw',
@@ -2784,7 +3255,7 @@ function pic(it, size) {
   }, it[1]);
   if (!it[1]) return h('span', {
     class: 'zhpic'
-  }, it[2] || '?');
+  }, zhRuby(it[2] || '?'));
   return h('span', {}, it[1]);
 }
 var COLOURS = {
@@ -3773,10 +4244,10 @@ function paceSelect() {
       PACE = Number(sel.value);
       setProfField('pace', PACE);
     }
-  }, opts.map(function (_ref3) {
-    var _ref4 = _slicedToArray(_ref3, 2),
-      v = _ref4[0],
-      t = _ref4[1];
+  }, opts.map(function (_ref5) {
+    var _ref6 = _slicedToArray(_ref5, 2),
+      v = _ref6[0],
+      t = _ref6[1];
     return h('option', {
       value: v,
       selected: PACE === v
@@ -3989,10 +4460,10 @@ R.yn = function (d) {
   var sel = d.st.map(function () {
     return null;
   });
-  var rows = d.st.map(function (_ref5, i) {
-    var _ref6 = _slicedToArray(_ref5, 2),
-      s = _ref6[0],
-      a = _ref6[1];
+  var rows = d.st.map(function (_ref7, i) {
+    var _ref8 = _slicedToArray(_ref7, 2),
+      s = _ref8[0],
+      a = _ref8[1];
     var y = h('button', {
       onclick: function onclick() {
         sel[i] = 1;
@@ -4033,10 +4504,10 @@ R.yn = function (d) {
     grade(show) {
       var got = 0;
       var review = [];
-      d.st.forEach(function (_ref7, i) {
-        var _ref8 = _slicedToArray(_ref7, 2),
-          s = _ref8[0],
-          a = _ref8[1];
+      d.st.forEach(function (_ref9, i) {
+        var _ref0 = _slicedToArray(_ref9, 2),
+          s = _ref0[0],
+          a = _ref0[1];
         var ok = sel[i] === a;
         if (ok) got++;
         if (show) {
@@ -4173,10 +4644,10 @@ R.gap = function (d) {
       story.append(g);
     } else story.append(part);
   });
-  var bankBtns = shuffle(d.bank).map(function (_ref9) {
-    var _ref0 = _slicedToArray(_ref9, 2),
-      w = _ref0[0],
-      e = _ref0[1];
+  var bankBtns = shuffle(d.bank).map(function (_ref1) {
+    var _ref10 = _slicedToArray(_ref1, 2),
+      w = _ref10[0],
+      e = _ref10[1];
     return h('button', {
       onclick: function onclick() {
         if (act == null) return;
@@ -4249,10 +4720,10 @@ R.lines = function (d) {
   var pEls = {};
   var people = h('div', {
     class: 'people'
-  }, shuffle(d.people).map(function (_ref1) {
-    var _ref10 = _slicedToArray(_ref1, 2),
-      id = _ref10[0],
-      e = _ref10[1];
+  }, shuffle(d.people).map(function (_ref11) {
+    var _ref12 = _slicedToArray(_ref11, 2),
+      id = _ref12[0],
+      e = _ref12[1];
     var tag = h('span', {
       class: 'tag'
     });
@@ -4278,10 +4749,10 @@ R.lines = function (d) {
   var nEls = {};
   var names = h('div', {
     class: 'names'
-  }, d.names.map(function (_ref11) {
-    var _ref12 = _slicedToArray(_ref11, 3),
-      n = _ref12[0],
-      s = _ref12[2];
+  }, d.names.map(function (_ref13) {
+    var _ref14 = _slicedToArray(_ref13, 3),
+      n = _ref14[0],
+      s = _ref14[2];
     var el = h('div', {
       class: 'name',
       onclick: function onclick() {
@@ -4326,9 +4797,9 @@ R.lines = function (d) {
       }, {
         pause: 3,
         label: '👀 先看圖'
-      }].concat(_toConsumableArray(d.names.flatMap(function (_ref13, i) {
-        var _ref14 = _slicedToArray(_ref13, 3),
-          s = _ref14[2];
+      }].concat(_toConsumableArray(d.names.flatMap(function (_ref15, i) {
+        var _ref16 = _slicedToArray(_ref15, 3),
+          s = _ref16[2];
         return [{
           say: s,
           label: `🎧 第一次播放（${i + 1}/${d.names.length}）`
@@ -4342,9 +4813,9 @@ R.lines = function (d) {
       }, {
         pause: 3,
         label: '準備'
-      }], _toConsumableArray(d.names.flatMap(function (_ref15, i) {
-        var _ref16 = _slicedToArray(_ref15, 3),
-          s = _ref16[2];
+      }], _toConsumableArray(d.names.flatMap(function (_ref17, i) {
+        var _ref18 = _slicedToArray(_ref17, 3),
+          s = _ref18[2];
         return [{
           say: s,
           label: `🎧 第二次播放（${i + 1}/${d.names.length}）`
@@ -4358,10 +4829,10 @@ R.lines = function (d) {
       var got = 0;
       var review = [];
       var pe = Object.fromEntries(d.people);
-      d.names.forEach(function (_ref17) {
-        var _ref18 = _slicedToArray(_ref17, 2),
-          n = _ref18[0],
-          id = _ref18[1];
+      d.names.forEach(function (_ref19) {
+        var _ref20 = _slicedToArray(_ref19, 2),
+          n = _ref20[0],
+          id = _ref20[1];
         var ok = assign[n] === id;
         if (ok) got++;
         if (show) {
@@ -4374,10 +4845,10 @@ R.lines = function (d) {
           ok
         });
       });
-      if (show) d.names.forEach(function (_ref19) {
-        var _ref20 = _slicedToArray(_ref19, 2),
-          n = _ref20[0],
-          id = _ref20[1];
+      if (show) d.names.forEach(function (_ref21) {
+        var _ref22 = _slicedToArray(_ref21, 2),
+          n = _ref22[0],
+          id = _ref22[1];
         pEls[id].tag.textContent = n;
       });
       return {
@@ -4394,10 +4865,10 @@ R.colour = function (d) {
   var cr = {};
   var pal = h('div', {
     class: 'palette'
-  }, Object.entries(COLOURS).map(function (_ref21) {
-    var _ref22 = _slicedToArray(_ref21, 2),
-      n = _ref22[0],
-      c = _ref22[1];
+  }, Object.entries(COLOURS).map(function (_ref23) {
+    var _ref24 = _slicedToArray(_ref23, 2),
+      n = _ref24[0],
+      c = _ref24[1];
     var b = h('button', {
       class: 'crayon',
       style: `background:${c}`,
@@ -4413,10 +4884,10 @@ R.colour = function (d) {
   var oEls = {};
   var objs = h('div', {
     class: 'objs'
-  }, shuffle(d.objs).map(function (_ref23) {
-    var _ref24 = _slicedToArray(_ref23, 2),
-      n = _ref24[0],
-      e = _ref24[1];
+  }, shuffle(d.objs).map(function (_ref25) {
+    var _ref26 = _slicedToArray(_ref25, 2),
+      n = _ref26[0],
+      e = _ref26[1];
     var el = h('button', {
       class: 'obj',
       onclick: function onclick() {
@@ -4440,9 +4911,9 @@ R.colour = function (d) {
       class: 'qtext'
     }, d.title), audioBar(all, '播放全部'), h('div', {
       class: 'inst lp'
-    }, d.inst.map(function (_ref25, i) {
-      var _ref26 = _slicedToArray(_ref25, 3),
-        s = _ref26[2];
+    }, d.inst.map(function (_ref27, i) {
+      var _ref28 = _slicedToArray(_ref27, 3),
+        s = _ref28[2];
       return h('div', {}, h('button', {
         class: 'mini',
         onclick: function onclick() {
@@ -4459,9 +4930,9 @@ R.colour = function (d) {
       }, {
         pause: 3,
         label: '👀 先看圖'
-      }].concat(_toConsumableArray(d.inst.flatMap(function (_ref27, i) {
-        var _ref28 = _slicedToArray(_ref27, 3),
-          s = _ref28[2];
+      }].concat(_toConsumableArray(d.inst.flatMap(function (_ref29, i) {
+        var _ref30 = _slicedToArray(_ref29, 3),
+          s = _ref30[2];
         return [{
           say: s,
           label: `🎧 第一次播放（${i + 1}/${d.inst.length}）`
@@ -4475,9 +4946,9 @@ R.colour = function (d) {
       }, {
         pause: 3,
         label: '準備'
-      }], _toConsumableArray(d.inst.flatMap(function (_ref29, i) {
-        var _ref30 = _slicedToArray(_ref29, 3),
-          s = _ref30[2];
+      }], _toConsumableArray(d.inst.flatMap(function (_ref31, i) {
+        var _ref32 = _slicedToArray(_ref31, 3),
+          s = _ref32[2];
         return [{
           say: s,
           label: `🎧 第二次播放（${i + 1}/${d.inst.length}）`
@@ -4490,10 +4961,10 @@ R.colour = function (d) {
     grade(show) {
       var got = 0;
       var review = [];
-      d.inst.forEach(function (_ref31) {
-        var _ref32 = _slicedToArray(_ref31, 2),
-          n = _ref32[0],
-          c = _ref32[1];
+      d.inst.forEach(function (_ref33) {
+        var _ref34 = _slicedToArray(_ref33, 2),
+          n = _ref34[0],
+          c = _ref34[1];
         var ok = painted[n] === c;
         if (ok) got++;
         if (show) oEls[n].classList.add(ok ? 'right' : 'wrong');
@@ -4552,7 +5023,7 @@ R.where = function (d) {
       }
     }, p, h('small', {
       class: 'zh'
-    }, POS_ZH[p]));
+    }, zhRuby(POS_ZH[p])));
   });
   return {
     el: h('div', {}, h('div', {
@@ -4718,18 +5189,18 @@ function buildMaps() {
       if (it[1] && !/^\d+$/.test(it[1]) && !_e2w[it[1]]) _e2w[it[1]] = it[0];
     });
   });
-  RW3.forEach(function (_ref33) {
-    var _ref34 = _slicedToArray(_ref33, 2),
-      w = _ref34[0],
-      e = _ref34[1];
+  RW3.forEach(function (_ref35) {
+    var _ref36 = _slicedToArray(_ref35, 2),
+      w = _ref36[0],
+      e = _ref36[1];
     if (!_winfo[w]) _winfo[w] = [w, e, ''];
     if (!_e2w[e]) _e2w[e] = w;
   });
   RW4.forEach(function (t) {
-    return t.bank.forEach(function (_ref35) {
-      var _ref36 = _slicedToArray(_ref35, 2),
-        w = _ref36[0],
-        e = _ref36[1];
+    return t.bank.forEach(function (_ref37) {
+      var _ref38 = _slicedToArray(_ref37, 2),
+        w = _ref38[0],
+        e = _ref38[1];
       if (!_winfo[w]) _winfo[w] = [w, e, ''];
     });
   });
@@ -5529,10 +6000,10 @@ function showVocab(cat) {
     onclick: home
   }, '← 首頁'), h('h2', {}, '📚 Words 單字卡')), h('div', {
     class: 'chips'
-  }, Object.entries(VOCAB).map(function (_ref37) {
-    var _ref38 = _slicedToArray(_ref37, 2),
-      k = _ref38[0],
-      v = _ref38[1];
+  }, Object.entries(VOCAB).map(function (_ref39) {
+    var _ref40 = _slicedToArray(_ref39, 2),
+      k = _ref40[0],
+      v = _ref40[1];
     return h('button', {
       class: 'chip' + (k === cat ? ' on' : ''),
       onclick: function onclick() {
