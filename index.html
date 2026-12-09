@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<script>(function(){var V='1795923643168';try{var x=new XMLHttpRequest();x.open('GET','version.json?t='+Date.now(),true);x.onload=function(){try{var r=JSON.parse(x.responseText);if(r.v&&r.v!==V){var k='yle_reload_'+r.v;if(!sessionStorage.getItem(k)){sessionStorage.setItem(k,'1');location.replace(location.pathname+'?v='+r.v);}}}catch(e){}};x.send();}catch(e){}})();</script>
+<script>(function(){var V='1796818830793';try{var x=new XMLHttpRequest();x.open('GET','version.json?t='+Date.now(),true);x.onload=function(){try{var r=JSON.parse(x.responseText);if(r.v&&r.v!==V){var k='yle_reload_'+r.v;if(!sessionStorage.getItem(k)){sessionStorage.setItem(k,'1');location.replace(location.pathname+'?v='+r.v);}}}catch(e){}};x.send();}catch(e){}})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>YLE Starters 英語練習樂園</title>
@@ -154,7 +154,16 @@ table.rev tr.x td{background:#fff5f7}
 .rb.due{background:#ffe0e6;color:#c2184b}.bkbox{background:#fff;border:2px solid var(--line);border-radius:16px;padding:10px 14px;margin-top:14px}
 .bkbox summary{font-weight:800;cursor:pointer;font-size:17px}
 textarea.bk{width:100%;height:70px;font-size:12px;border:2px solid var(--line);border-radius:10px;padding:6px;font-family:monospace}
-.ghost.arm{background:var(--red);color:#fff}
+.ghost.arm{background:var(--red);color:#fff}.zhpic{font-size:22px;font-weight:900;color:var(--purple);font-family:"Noto Sans TC";line-height:1.2;display:inline-block;padding:4px}
+.opt .zhpic{font-size:20px}
+.wstage{position:relative;height:190px;margin:10px auto;max-width:360px;background:linear-gradient(#e6f6ff,#effbe6);border-radius:20px;border:3px solid #cde6d0}
+.wstage .wb{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);font-size:96px;z-index:2;line-height:1}
+.wstage .wb.wl{left:24%}.wstage .wb.wr{left:76%}
+.wstage .wa{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);font-size:52px;z-index:3;line-height:1}
+.wa.p-on{top:22%}.wa.p-under{top:93%;font-size:44px}.wa.p-in{top:63%;font-size:40px}
+.wa.p-behind{top:40%;left:62%;z-index:1;font-size:46px}.wa.p-in-front-of{top:76%;left:42%;font-size:64px;z-index:4}
+.wa.p-next-to{left:80%}.wa.p-between{left:50%}
+.opt.wopt{min-width:110px;min-height:72px;font-size:22px;font-weight:800;padding:6px 12px}.opt.wopt small{font-size:14px}
 .note{background:#fff;border-radius:16px;padding:12px 16px;border:2px solid var(--line);font-family:"Noto Sans TC";font-size:15px;color:var(--soft);margin-top:18px;line-height:1.7}
 h2{margin:4px 0 6px;font-size:28px}
 .opts>*,.tf>*,.chips>*,.toolbar>*,.audio>*,.names>*,.bank>*,.tiles>*,.slots>*,.palette>*,.avs>*,.scene>*,.foot>*,.bars>*,.yn>*{margin:3px}
@@ -1663,6 +1672,12 @@ var AUDIO_MAP = /*AUDIO_MAP*/{
   "donkey": "9443b0fceb8c.mp3",
   "jellyfish": "9787922f286a.mp3",
   "polar bear": "122db4813961.mp3",
+  "bee": "9dfd70fdf15a.mp3",
+  "bear": "893b56e3cfe1.mp3",
+  "animal": "1e4483e83302.mp3",
+  "pet": "6c43c0a88fbf.mp3",
+  "tail": "7aea2552dfe7.mp3",
+  "zoo": "d2cbe65f53da.mp3",
   "apple": "1f3870be274f.mp3",
   "banana": "72b302bf297a.mp3",
   "orange": "fe01d67a002d.mp3",
@@ -1693,6 +1708,19 @@ var AUDIO_MAP = /*AUDIO_MAP*/{
   "meat": "07202a7e6cbf.mp3",
   "sweets": "2c6bbccfa258.mp3",
   "fruit": "e0deff349b2c.mp3",
+  "bean": "46086bc60bd5.mp3",
+  "pea": "936d8f082756.mp3",
+  "breakfast": "835ef6c0b299.mp3",
+  "lunch": "bba63abce25e.mp3",
+  "dinner": "ad5acdfacefd.mp3",
+  "fries": "3dbb06dad6b1.mp3",
+  "lemonade": "1b908e69c964.mp3",
+  "lime": "67c0ecaf5a1b.mp3",
+  "meatballs": "81ebba741556.mp3",
+  "pie": "ea702ba4205c.mp3",
+  "candy": "c48ba993d35c.mp3",
+  "food": "62506be34d57.mp3",
+  "grape": "b781cbb29054.mp3",
   "red": "bda9643ac660.mp3",
   "blue": "48d6215903df.mp3",
   "green": "9f27410725ab.mp3",
@@ -1703,6 +1731,7 @@ var AUDIO_MAP = /*AUDIO_MAP*/{
   "grey": "ca50000a180a.mp3",
   "black": "1ffd9e753c80.mp3",
   "white": "d508fe45ceca.mp3",
+  "gray": "cda7a650c585.mp3",
   "one": "f97c5d29941b.mp3",
   "two": "b8a9f715dbb6.mp3",
   "three": "35d6d33467aa.mp3",
@@ -1734,6 +1763,7 @@ var AUDIO_MAP = /*AUDIO_MAP*/{
   "hair": "2c5ca38849d1.mp3",
   "face": "d5ca322453f2.mp3",
   "head": "96e89a298e0a.mp3",
+  "body": "841a2d689ad8.mp3",
   "T-shirt": "a19377ffbff7.mp3",
   "shirt": "c9507f538a6e.mp3",
   "dress": "ccaaac957ec3.mp3",
@@ -1747,6 +1777,12 @@ var AUDIO_MAP = /*AUDIO_MAP*/{
   "bag": "4a82715423d6.mp3",
   "watch": "d2974c96dc96.mp3",
   "shorts": "a68194ea71e2.mp3",
+  "baseball cap": "4e335d0b6206.mp3",
+  "boots": "680561bec052.mp3",
+  "clothes": "e7a80f49aaf2.mp3",
+  "handbag": "20de6ed27a63.mp3",
+  "skirt": "25035b696ada.mp3",
+  "trousers": "1a637268f7ae.mp3",
   "mum": "63cd0b85fb56.mp3",
   "dad": "df3939f11965.mp3",
   "baby": "6848d756da66.mp3",
@@ -1760,6 +1796,17 @@ var AUDIO_MAP = /*AUDIO_MAP*/{
   "woman": "56609ab6ba04.mp3",
   "teacher": "8d7883854312.mp3",
   "friend": "3af00c6cad11.mp3",
+  "cousin": "73d0622855cc.mp3",
+  "father": "0de959beaa82.mp3",
+  "mother": "6ee6a213cb02.mp3",
+  "kid": "7de007e43f10.mp3",
+  "child": "1b7d5726533a.mp3",
+  "children": "268184c12df0.mp3",
+  "person": "8b0a44048f58.mp3",
+  "people": "12a032ce9179.mp3",
+  "grandma": "a5d19cdd5fd1.mp3",
+  "grandpa": "224c1c878dec.mp3",
+  "family": "0d3fda0bdbb9.mp3",
   "ball": "7a10ea1b9b28.mp3",
   "doll": "268a155aaa52.mp3",
   "kite": "4781ac9273d3.mp3",
@@ -1782,6 +1829,21 @@ var AUDIO_MAP = /*AUDIO_MAP*/{
   "hockey": "df0349ce110b.mp3",
   "badminton": "019b0b27113b.mp3",
   "table tennis": "2db1f3816b25.mp3",
+  "bat": "5f3f4681121b.mp3",
+  "board game": "a5adfa8e6a57.mp3",
+  "skateboard": "6231bb17f25c.mp3",
+  "skateboarding": "9d2fb5476f8a.mp3",
+  "football": "37b4e2d82900.mp3",
+  "soccer": "da443a0ad979.mp3",
+  "sport": "3823552b7a2b.mp3",
+  "tennis racket": "edff68cbaa64.mp3",
+  "hobby": "128b6697ec11.mp3",
+  "music": "18d676991926.mp3",
+  "song": "683eb609607a.mp3",
+  "story": "bec670e5a554.mp3",
+  "photo": "5ae0c1c8a526.mp3",
+  "fishing": "819a07afa4ab.mp3",
+  "toy": "10016b6ed5a5.mp3",
   "book": "821f03288846.mp3",
   "pen": "03f00e8e9d0d.mp3",
   "pencil": "a8f6830bce79.mp3",
@@ -1794,6 +1856,37 @@ var AUDIO_MAP = /*AUDIO_MAP*/{
   "door": "2feaaf89c217.mp3",
   "window": "05b8c74cbd96.mp3",
   "picture": "5456fc54c74a.mp3",
+  "school": "7516c3b35580.mp3",
+  "classroom": "c756662595bb.mp3",
+  "class": "a2f2ed4f8ebc.mp3",
+  "classmate": "d044d5b7d529.mp3",
+  "lesson": "6220a030be5f.mp3",
+  "board": "1145f263256c.mp3",
+  "desk": "b506e098cf25.mp3",
+  "eraser": "91e9b37f5877.mp3",
+  "rubber": "a6b0d428cb67.mp3",
+  "alphabet": "cafc7170ed01.mp3",
+  "letter": "f5b75010ea8a.mp3",
+  "word": "c47d187067c6.mp3",
+  "sentence": "d866f4a8ea8e.mp3",
+  "question": "5494af1f14a8.mp3",
+  "answer": "a363b8d13575.mp3",
+  "example": "1a79a4d60de6.mp3",
+  "page": "71860c77c674.mp3",
+  "line": "6438c669e0d0.mp3",
+  "part": "f4c9385f1902.mp3",
+  "poster": "49e20b8766c8.mp3",
+  "tablet": "c4e0ba542238.mp3",
+  "keyboard": "388a56dbb62a.mp3",
+  "tick": "e5e5c0754f1e.mp3",
+  "cross": "22aadb26447d.mp3",
+  "playground": "96c70b1dc045.mp3",
+  "English": "78463a384a5a.mp3",
+  "number": "b1bc248a7ff2.mp3",
+  "drawing": "d8eb87629476.mp3",
+  "painting": "6a7c1b1d588c.mp3",
+  "name": "b068931cc450.mp3",
+  "thing": "8afc1e9bec81.mp3",
   "house": "2ca63cddd54f.mp3",
   "bed": "001cbc059a40.mp3",
   "bath": "d01befa8b178.mp3",
@@ -1815,10 +1908,14 @@ var AUDIO_MAP = /*AUDIO_MAP*/{
   "camera": "dd6d2dcc679d.mp3",
   "radio": "a398fb77df76.mp3",
   "bookcase": "796ab53acf96.mp3",
+  "sand": "88336b5bb2a1.mp3",
   "bus": "d20f83ee6933.mp3",
   "motorbike": "165c6110e908.mp3",
   "helicopter": "e29e13ac702a.mp3",
   "lorry": "55ab85e676ef.mp3",
+  "ship": "2a3f1166b041.mp3",
+  "truck": "a9cb430b8b1d.mp3",
+  "drive": "4aa1e7414849.mp3",
   "run": "a53108f7543b.mp3",
   "swim": "539125fdf85b.mp3",
   "sing": "db853ec3ecf7.mp3",
@@ -1833,8 +1930,171 @@ var AUDIO_MAP = /*AUDIO_MAP*/{
   "clap": "bb5b2ae1f133.mp3",
   "smile": "3ddaeb82fbba.mp3",
   "kick": "f175e09ccd29.mp3",
+  "walk": "46f963157601.mp3",
+  "jump": "ba535ef5a9f7.mp3",
+  "wave": "b2d7d7656eb4.mp3",
+  "catch": "a8982eb2a988.mp3",
+  "throw": "959b7175f884.mp3",
+  "bounce": "23a817b7113a.mp3",
+  "hit": "f09328d495fa.mp3",
+  "fly": "af17bc3b4a86.mp3",
+  "listen": "839d7228b5cc.mp3",
+  "look": "8c4291f6956d.mp3",
+  "see": "1e8e42b87a65.mp3",
+  "say": "a53ff64efd16.mp3",
+  "talk": "64b59718a47c.mp3",
+  "tell": "fe17ec3c451f.mp3",
+  "ask": "5ed33f700877.mp3",
+  "learn": "339d8d14024f.mp3",
+  "know": "af9dc3cd6ce2.mp3",
+  "understand": "67b0d7c16929.mp3",
+  "spell": "f557af0ee91e.mp3",
+  "count": "e2942a04780e.mp3",
+  "add": "34ec78fcc91f.mp3",
+  "draw": "817491bc7777.mp3",
+  "colour": "296cc9a02b16.mp3",
+  "point": "78ee54aa8f81.mp3",
+  "choose": "ebd73ade48cb.mp3",
+  "complete": "d9a22d7a8178.mp3",
+  "find": "ea170e2cafb1.mp3",
+  "give": "a1ec23e9b9ab.mp3",
+  "hold": "af1d8213f4a2.mp3",
+  "pick up": "e3cf48bb1f35.mp3",
+  "put": "8e13ffc9fd9d.mp3",
+  "show": "a7dd12b1dab1.mp3",
+  "open": "7cef8a734855.mp3",
+  "close": "716f6b30598b.mp3",
+  "start": "ea2b2676c28c.mp3",
+  "stop": "ef399b2d446b.mp3",
+  "end": "7f021a1415b8.mp3",
+  "try": "080f651e3fcc.mp3",
+  "come": "12de3a4dab98.mp3",
+  "go": "34d1f91fb2e5.mp3",
+  "sit": "87d4eeb7dec7.mp3",
+  "stand": "945b93f37cd9.mp3",
+  "wear": "ff07673105bd.mp3",
+  "make": "099dafc678df.mp3",
+  "play": "a3b34c0871dc.mp3",
+  "like": "be1ab1632e42.mp3",
+  "love": "b5c0b187fe30.mp3",
+  "want": "a3186a309d94.mp3",
+  "would like": "1578ba1136c0.mp3",
+  "enjoy": "76e369257240.mp3",
+  "live": "d0dbe915091d.mp3",
+  "go to bed": "2aa6db0f7160.mp3",
+  "go to sleep": "15a0b31cd95b.mp3",
+  "take a photo": "85b9b71643e7.mp3",
+  "get": "b5eda0a74558.mp3",
+  "look at": "86c1ac58f0f7.mp3",
+  "have got": "da9e5c918b1e.mp3",
+  "apartment": "cd2158f023ff.mp3",
+  "flat": "37fc7edee25a.mp3",
+  "kitchen": "09228dac1556.mp3",
+  "bathroom": "67518d646b9c.mp3",
+  "bedroom": "cff8b1fe9362.mp3",
+  "dining room": "b530030d8bea.mp3",
+  "living room": "595201ede490.mp3",
+  "hall": "5ab06702d8b5.mp3",
+  "armchair": "7d7ad4cff5c9.mp3",
+  "cupboard": "cba460eae606.mp3",
+  "mat": "4a258d930b7d.mp3",
+  "rug": "717de68e813c.mp3",
+  "floor": "7515875808ef.mp3",
+  "wall": "2d86bdac01a3.mp3",
+  "table": "aab9e1de16f3.mp3",
+  "room": "fef2576d54db.mp3",
+  "home": "106a6c241b87.mp3",
+  "shop": "fb54f3c5992b.mp3",
+  "store": "8cd892b7b97e.mp3",
+  "bookshop": "2a4a0bf95d32.mp3",
+  "morning": "c7c3169c21f1.mp3",
+  "afternoon": "75631f399043.mp3",
+  "evening": "ee1150845fa3.mp3",
+  "night": "93a04b066fd8.mp3",
+  "day": "628b7db04235.mp3",
+  "today": "c5e7dfaf771d.mp3",
+  "year": "84cdc76cabf4.mp3",
+  "birthday": "cf673f7ee888.mp3",
+  "happy": "56ab24c15b72.mp3",
+  "sad": "49f0bad29968.mp3",
+  "angry": "6e6b4c3e0cf3.mp3",
+  "scary": "d41134fbdb1a.mp3",
+  "silly": "6e59126599d5.mp3",
+  "funny": "8704daa9d50e.mp3",
+  "cool": "b1f4f9a523e3.mp3",
+  "fantastic": "9a7d3e2c3ffb.mp3",
+  "great": "acaa16770db7.mp3",
+  "good": "755f85c2723b.mp3",
+  "nice": "7c6483ddcd99.mp3",
+  "fun": "77004ea213d5.mp3",
+  "beautiful": "e8008e06909d.mp3",
+  "ugly": "92cc3d581fc3.mp3",
+  "big": "d861877da56b.mp3",
+  "small": "eb5c1399a871.mp3",
+  "long": "0f5264038205.mp3",
+  "short": "4f09daa9d95b.mp3",
+  "new": "22af645d1859.mp3",
+  "old": "149603e6c035.mp3",
+  "young": "f6182f0359f7.mp3",
+  "clean": "123402c04dcf.mp3",
+  "dirty": "32478ef751ab.mp3",
+  "closed": "349e68633072.mp3",
+  "correct": "e5d7cffe2565.mp3",
+  "right": "7c4f29407893.mp3",
+  "double": "e8cd7da078a8.mp3",
+  "favourite": "914b0d3f5a30.mp3",
+  "on": "ed2b5c0139ce.mp3",
+  "under": "388fa2509025.mp3",
+  "in": "13b5bfe96f3e.mp3",
+  "behind": "9da3be8f92c0.mp3",
+  "in front of": "2917f8743e8d.mp3",
+  "next to": "c9e244f79983.mp3",
+  "between": "2942c466ae98.mp3",
+  "hello": "5d41402abc4b.mp3",
+  "hi": "49f68a5c8493.mp3",
+  "goodbye": "69faab626835.mp3",
+  "bye": "bfa99df33b13.mp3",
+  "see you": "8a0422b3390a.mp3",
+  "thank you": "455472b522fd.mp3",
+  "thanks": "71d3e8b42792.mp3",
+  "please": "6050ce63e4bc.mp3",
+  "sorry": "73cf0e388971.mp3",
+  "pardon": "7717fdf71bcc.mp3",
+  "yes": "a6105c0a611b.mp3",
+  "no": "7fa3b767c460.mp3",
+  "OK": "e0aa021e21dd.mp3",
+  "well done": "e53992bb5f7a.mp3",
+  "me too": "ceee81601728.mp3",
+  "don't worry": "52427bbb40c1.mp3",
+  "oh dear": "fdf4dd36a9e2.mp3",
+  "hooray": "9cc6a2962537.mp3",
+  "wow": "bcedc450f848.mp3",
+  "really": "d2d92eb96ffa.mp3",
+  "again": "639849f6b368.mp3",
+  "here": "6c92285fa6d3.mp3",
+  "there": "d850f04cdb48.mp3",
+  "now": "97bc592b27a9.mp3",
+  "very": "f016441d00c1.mp3",
+  "too": "b403d3f0efbf.mp3",
+  "let's": "3f347890f95e.mp3",
+  "mine": "918b81db5e91.mp3",
+  "yours": "2efe0008f59e.mp3",
+  "ours": "abdc793c700a.mp3",
+  "hers": "8247d4f202b4.mp3",
+  "theirs": "ce97a90ef59e.mp3",
+  "whose": "1123c0b8b999.mp3",
+  "Miss": "e7ddb7cd777b.mp3",
+  "Mr": "2c9b5b15a6d3.mp3",
+  "Mrs": "7f2a1b59ac1a.mp3",
+  "a lot": "75e7e39975a6.mp3",
+  "lots of": "f23ab6c89fc9.mp3",
+  "from": "d98a07f84921.mp3",
+  "about": "46b3931b9959.mp3",
+  "not": "d529e941509e.mp3",
+  "then": "0e5243d99655.mp3",
+  "those": "43a0a1e8212c.mp3",
+  "these": "bd4c4ea1b44a.mp3",
   "legs": "86acdeeaa47a.mp3",
-  "tail": "7aea2552dfe7.mp3",
   "shoes": "b0a8b6f82047.mp3",
   "trees": "2d5563ed288a.mp3",
   "I am a small animal. I live in a house with a family. I have got four legs and a long tail. I like drinking milk and I love eating fish! In the day, I sleep on the bed. What am I? I am a cat!": "7458023011e4.mp3",
@@ -1852,7 +2112,10 @@ var AUDIO_MAP = /*AUDIO_MAP*/{
   "cars": "e66a124f9cab.mp3",
   "Monkeys are funny animals. They live in trees. They have got long arms and a long tail. Monkeys love eating bananas. They like playing with their friends.": "79b245a0b2d8.mp3",
   "Today I am at the beach with my family. The sea is blue and the sun is hot. My sister is playing with a ball. I am sitting on the sand and I am eating an ice cream. My dad has got a big boat!": "88211e7b49e2.mp3",
-  "football": "37b4e2d82900.mp3",
+  "I live in a small apartment with my family. In the kitchen my mum makes breakfast. We eat in the dining room. In the evening we watch TV in the living room.": "91f9b0467a3e.mp3",
+  "stories": "5e0bfe3e3e1c.mp3",
+  "songs": "403a06e3848b.mp3",
+  "This is my classroom. My teacher writes on the board. We read stories and sing songs. After lunch we play on the playground. My favourite lesson is English!": "1f5753610ce1.mp3",
   "bicycle": "9e8e37aeb444.mp3",
   "icecream": "c969b336246b.mp3",
   "swimming": "f853b10af73a.mp3",
@@ -1891,6 +2154,12 @@ var AUDIO_MAP = /*AUDIO_MAP*/{
   "lily": "89f288757f4d.mp3",
   "How many children are there in the park? There are fourteen children.": "17b0bacf761c.mp3",
   "Who is your English teacher? It's Mr Green. G, R, E, E, N.": "84841fd5dcc1.mp3",
+  "What's your name? I'm Alice. How do you spell that? A, L, I, C, E.": "89ef890483c1.mp3",
+  "alice": "6384e2b2184b.mp3",
+  "Who is your friend? His name is Mark. M, A, R, K.": "427776d76c14.mp3",
+  "mark": "ea82410c7a99.mp3",
+  "How many lessons have you got today? We've got five lessons.": "c18f0f55ab3c.mp3",
+  "How many classmates have you got? I've got sixteen classmates.": "b948b5f68719.mp3",
   "Ann, what are you eating? I'm eating a banana. I love bananas!": "51eba8556281.mp3",
   "Listen and tick the box. What is Ann eating?": "917ef98eeab8.mp3",
   "Ben, have you got a pet? Yes, I've got a fish. It's orange.": "80048ba19e4d.mp3",
@@ -1939,6 +2208,26 @@ var AUDIO_MAP = /*AUDIO_MAP*/{
   "Listen and tick the box. What is Alex's favourite food?": "1e239888aa72.mp3",
   "Pat, where is your sister? Is she the girl with the ice cream? No, she's the girl with the balloon.": "b865374e0927.mp3",
   "Listen and tick the box. Which girl is Pat's sister?": "d8329569c8e0.mp3",
+  "Where is Mum? Is she in the bathroom? No, she's in the kitchen. She's making dinner.": "655a3ccee917.mp3",
+  "Listen and tick the box. Where is Mum?": "c5c4db325e25.mp3",
+  "Tom, is your birthday party in the morning? No, it's in the afternoon.": "0a61d9e12ab2.mp3",
+  "Listen and tick the box. When is Tom's birthday party?": "21b9a67a95da.mp3",
+  "How is Ben today? Is he sad? No, he isn't. He's very happy!": "43ebfbd9a1a0.mp3",
+  "Listen and tick the box. How is Ben today?": "ceaed00f1d9c.mp3",
+  "Lucy, do you want some pie? No, thank you. I want some beans, please.": "40c59b74295f.mp3",
+  "Listen and tick the box. What does Lucy want?": "4357aa3d9958.mp3",
+  "Is Dad wearing his boots? No, he's wearing his baseball cap.": "df4d998b1be1.mp3",
+  "Listen and tick the box. What is Dad wearing?": "4f15f609ede7.mp3",
+  "Anna, what's your hobby? Do you like music? Yes, but my hobby is skateboarding.": "8acd0e4b7979.mp3",
+  "Listen and tick the box. What is Anna's hobby?": "40b13a61757e.mp3",
+  "Sam, do you want eggs for breakfast? No, I want bread and milk.": "e256f5730018.mp3",
+  "Listen and tick the box. What does Sam want for breakfast?": "771e912c806a.mp3",
+  "Alice, have you got a pet? Yes, I've got a mouse. It's very small.": "820934a21785.mp3",
+  "Listen and tick the box. Which is Alice's pet?": "25764f9ebd7b.mp3",
+  "Mark, are you reading a story? No, I'm listening to music.": "f41f144ad741.mp3",
+  "Listen and tick the box. What is Mark doing?": "5361a8a75764.mp3",
+  "Grace, what can you see? Is that a truck? No, it's a ship!": "3ce7cd42bf7e.mp3",
+  "Listen and tick the box. What can Grace see?": "bdd4b0713a9e.mp3",
   "Can you see the girl with the kite? That's Lucy. She's flying her kite.": "d672674ee3b2.mp3",
   "Look at the boy on the bike. His name is Ben.": "ee3dfef756fa.mp3",
   "May is eating an ice cream. She loves ice cream!": "1388fe3a0f99.mp3",
@@ -1969,6 +2258,11 @@ var AUDIO_MAP = /*AUDIO_MAP*/{
   "Ben has got a robot. It's his favourite toy.": "b972b21e978c.mp3",
   "Eva is playing tennis.": "b1e6b7d620e8.mp3",
   "Nick is the boy with the basketball.": "02cc1c1472a3.mp3",
+  "Mark is the boy who is asking a question.": "ba8871af5f9d.mp3",
+  "Alice is the girl with the keyboard.": "4c34fcdc331a.mp3",
+  "Grace is the teacher. She is pointing at the board.": "54c356bd3ae8.mp3",
+  "Sam has got a crayon. He is drawing a picture.": "468174124849.mp3",
+  "Kim is reading a page of her book.": "b14a2c893211.mp3",
   "Can you see the ball? Colour the ball red.": "b11e048c8292.mp3",
   "Now colour the kite yellow.": "aa0b0b6d2a9f.mp3",
   "Look at the car. Colour it blue.": "422b066a385b.mp3",
@@ -1999,6 +2293,12 @@ var AUDIO_MAP = /*AUDIO_MAP*/{
   "Now colour the ice cream brown.": "f39047f5d782.mp3",
   "Colour the apple green.": "280794866800.mp3",
   "And the banana? Colour it yellow.": "9755e2ade482.mp3",
+  "Can you see the boots? Colour them brown.": "b9dc21955886.mp3",
+  "Now colour the T-shirt green.": "7ba3dd0f8c54.mp3",
+  "Colour the trousers blue.": "e395b5078bb8.mp3",
+  "Look at the handbag. Colour it pink.": "5905028aa3aa.mp3",
+  "And the socks? Colour them yellow.": "aebc33014e67.mp3",
+  "socks": "3e5a1b3b9901.mp3",
   "This is a cat.": "2cc93518f600.mp3",
   "This is a horse.": "0764c023a943.mp3",
   "This is a banana.": "974079768735.mp3",
@@ -2037,6 +2337,25 @@ var AUDIO_MAP = /*AUDIO_MAP*/{
   "This is a sheep.": "e93732473fda.mp3",
   "This is a bath.": "994b7f8438a7.mp3",
   "This is a computer.": "65651da756af.mp3",
+  "This is a bee.": "e6e03f094e4b.mp3",
+  "These are boots.": "9002175737b6.mp3",
+  "This is a train.": "c36a9dccbcb0.mp3",
+  "This is a kitchen.": "e1b42454b0b0.mp3",
+  "This is a birthday cake.": "190ea9d21836.mp3",
+  "This is a skateboard.": "1f16cea4bcbc.mp3",
+  "This is a happy face.": "abc224cdc85a.mp3",
+  "This is an angry face.": "c3578667efdf.mp3",
+  "It is morning.": "825cfd33a536.mp3",
+  "This is a pie.": "9fa5131935b4.mp3",
+  "This is a board game.": "bf0cdeaf233b.mp3",
+  "This is a truck.": "942de89b0d36.mp3",
+  "These are beans.": "5eb783fd33ab.mp3",
+  "The door is open.": "ad0af8501c28.mp3",
+  "This is music.": "e28d8a4b9ed6.mp3",
+  "This is a keyboard.": "b58a53b7b2c5.mp3",
+  "This is a bear.": "99e6f6fa3ffc.mp3",
+  "This is a question.": "cb078949de5f.mp3",
+  "This is a bookshop.": "7f012fd780e2.mp3",
   "There are two dogs.": "1bf70e8c7914.mp3",
   "The girl has got a kite.": "509e7fde93c5.mp3",
   "There are four trees.": "2b4135fc8f59.mp3",
@@ -2067,6 +2386,42 @@ var AUDIO_MAP = /*AUDIO_MAP*/{
   "There is a clock.": "d700f927890c.mp3",
   "There is a bag.": "22937042a441.mp3",
   "There are two girls.": "7e4834a44a6e.mp3",
+  "There are two pies.": "d6f7c6db6c80.mp3",
+  "There are two chairs.": "d6f32a272a26.mp3",
+  "There is a dog in the kitchen.": "5908b7441ec3.mp3",
+  "There is some dinner on the table.": "5fafb7cb8a84.mp3",
+  "A boy has got a skateboard.": "dc46c0cbd7e4.mp3",
+  "There are three bees.": "689dfbd1216c.mp3",
+  "A girl has got a ball.": "29fee0091a59.mp3",
+  "There is a tree.": "8e37e688360c.mp3",
+  "The children are sad.": "56accb3630a9.mp3",
+  "Where is the cat?": "ecdf18ada1ce.mp3",
+  "It's in the box.": "cf3958a2c809.mp3",
+  "It's on the box.": "3c6f0e0fc17b.mp3",
+  "Where is the dog?": "559fa0917e48.mp3",
+  "It's under the bed.": "4085b2668388.mp3",
+  "Where is the ball?": "6eec0f488a4c.mp3",
+  "It's under the chair.": "04550ce4c146.mp3",
+  "Where is the bird?": "197e48f3340c.mp3",
+  "It's behind the tree.": "e7767dee86b3.mp3",
+  "It's in front of the tree.": "de6775c0d49a.mp3",
+  "Where is the mouse?": "ede45ad6a67d.mp3",
+  "It's next to the cheese.": "82e4324074c2.mp3",
+  "Where is the frog?": "7ae896115c1b.mp3",
+  "It's on the rock.": "0f720d8e3a08.mp3",
+  "Where is the girl?": "9ff8e58ce232.mp3",
+  "It's between the trees.": "7a66b1107099.mp3",
+  "Where is the teddy bear?": "f7f52377d6a2.mp3",
+  "It's on the bed.": "f115f3ae7a96.mp3",
+  "It's behind the sofa.": "cf02761b24d5.mp3",
+  "Where is the tortoise?": "f3d6b6cd27eb.mp3",
+  "It's next to the chair.": "12ddc38cde5c.mp3",
+  "Where is the apple?": "ba4f1d92a2c5.mp3",
+  "It's in the bag.": "61ddc355872b.mp3",
+  "Where is the duck?": "ba45965c5243.mp3",
+  "It's in front of the car.": "deabceded1bc.mp3",
+  "Where is the monkey?": "00b4b957a266.mp3",
+  "It's between the houses.": "3aed9e91df97.mp3",
   "Slow": "efa5397985b8.mp3",
   "Normal speed": "eb62925119c9.mp3",
   "Hello! I like apples and bananas.": "85c26c3c0cf5.mp3",
@@ -2426,6 +2781,9 @@ function pic(it, size) {
     class: 'num',
     style: size ? `font-size:${size}px` : ''
   }, it[1]);
+  if (!it[1]) return h('span', {
+    class: 'zhpic'
+  }, it[2] || '?');
   return h('span', {}, it[1]);
 }
 var COLOURS = {
@@ -2923,6 +3281,283 @@ var RW5 = [{
     q: 'What is the boy doing?',
     pre: '',
     ans: ['sleeping']
+  });
+  /* ---------- 2025 Starters 官方單字表補齊 ---------- */
+  addW('animals', [['bee', '🐝', '蜜蜂'], ['bear', '🐻', '熊'], ['animal', '🐾', '動物'], ['pet', '🐕', '寵物'], ['tail', '', '尾巴'], ['zoo', '', '動物園']]);
+  addW('food', [['bean', '🫘', '豆子'], ['pea', '🫛', '豌豆'], ['breakfast', '🥞', '早餐'], ['lunch', '🥪', '午餐'], ['dinner', '🍝', '晚餐'], ['fries', '🍟', '薯條（美式）'], ['lemonade', '🍹', '檸檬汽水'], ['lime', '🍋‍🟩', '萊姆'], ['meatballs', '', '肉丸'], ['pie', '🥧', '派'], ['candy', '🍭', '糖果（美式）'], ['food', '🍱', '食物'], ['grape', '🍇', '葡萄（一顆）']]);
+  addW('clothes', [['baseball cap', '🧢', '棒球帽'], ['boots', '👢', '靴子'], ['clothes', '👚', '衣服'], ['handbag', '👜', '手提包'], ['skirt', '', '裙子'], ['trousers', '👖', '長褲']]);
+  addW('toys', [['bat', '🏏', '球棒'], ['board game', '🎲', '桌遊'], ['skateboard', '🛹', '滑板'], ['skateboarding', '', '玩滑板'], ['football', '⚽', '足球'], ['soccer', '', '足球（美式）'], ['sport', '🏅', '運動'], ['tennis racket', '', '網球拍'], ['hobby', '', '嗜好'], ['music', '🎵', '音樂'], ['song', '🎶', '歌'], ['story', '📕', '故事'], ['photo', '🤳', '照片'], ['fishing', '🎣', '釣魚'], ['toy', '🧸', '玩具']]);
+  addW('family', [['cousin', '', '堂表兄弟姊妹'], ['father', '👨‍👦', '父親'], ['mother', '👩‍👧', '母親'], ['kid', '🧒', '小孩'], ['child', '🧒', '小孩（一個）'], ['children', '👧👦', '小孩們'], ['person', '🧍', '人（一個）'], ['people', '👥', '人們'], ['grandma', '👵', '奶奶／外婆'], ['grandpa', '👴', '爺爺／外公'], ['family', '👨‍👩‍👧‍👦', '家庭']]);
+  addW('body', [['body', '', '身體']]);
+  addW('transport', [['ship', '🚢', '大船'], ['truck', '🚚', '卡車（美式）'], ['drive', '🚘', '開車']]);
+  addW('school', [['school', '🏫', '學校'], ['classroom', '', '教室'], ['class', '', '班級'], ['classmate', '', '同學'], ['lesson', '', '課'], ['board', '', '黑板'], ['desk', '', '書桌'], ['eraser', '', '橡皮擦'], ['rubber', '', '橡皮擦（英式）'], ['alphabet', '🔤', '字母表'], ['letter', '🅰️', '字母'], ['word', '🗨️', '單字'], ['sentence', '📝', '句子'], ['question', '❓', '問題'], ['answer', '💬', '答案'], ['example', '', '例子'], ['page', '📃', '頁'], ['line', '➖', '線'], ['part', '🧩', '部分'], ['poster', '🪧', '海報'], ['tablet', '', '平板電腦'], ['keyboard', '⌨️', '鍵盤'], ['mouse', '🖱️', '滑鼠'], ['tick', '✔️', '打勾'], ['cross', '❌', '打叉'], ['playground', '🛝', '遊樂場'], ['English', '', '英文'], ['number', '🔢', '數字']]);
+  VOCAB.rooms = {
+    zh: '家裡房間',
+    icon: '🛋️',
+    w: [['apartment', '🏢', '公寓（美式）'], ['flat', '', '公寓（英式）'], ['kitchen', '🍳', '廚房'], ['bathroom', '🚿', '浴室'], ['bedroom', '🛌', '臥室'], ['dining room', '🍽️', '餐廳'], ['living room', '', '客廳'], ['hall', '', '走廊'], ['armchair', '💺', '扶手椅'], ['cupboard', '🗄️', '櫥櫃'], ['mat', '', '墊子'], ['rug', '', '地毯'], ['floor', '', '地板'], ['wall', '🧱', '牆'], ['table', '', '桌子'], ['room', '', '房間'], ['home', '🏘️', '家']]
+  };
+  VOCAB.places = {
+    zh: '地點',
+    icon: '🏪',
+    w: [['shop', '🏪', '商店'], ['store', '', '商店（美式）'], ['bookshop', '', '書店'], ['park', '🏞️', '公園'], ['playground', '🛝', '遊樂場'], ['zoo', '', '動物園'], ['beach', '🏖️', '海灘'], ['street', '🛣️', '街道'], ['school', '🏫', '學校']]
+  };
+  VOCAB.time = {
+    zh: '時間',
+    icon: '🕐',
+    w: [['morning', '🌅', '早上'], ['afternoon', '🌤️', '下午'], ['evening', '🌆', '傍晚'], ['night', '🌙', '晚上'], ['day', '', '白天；一天'], ['today', '', '今天'], ['year', '', '年'], ['birthday', '🎂', '生日']]
+  };
+  VOCAB.adjectives = {
+    zh: '心情和形容詞',
+    icon: '😄',
+    w: [['happy', '😄', '快樂的'], ['sad', '😢', '難過的'], ['angry', '😠', '生氣的'], ['scary', '👻', '可怕的'], ['silly', '🤪', '傻傻的'], ['funny', '😂', '好笑的'], ['cool', '😎', '很酷的'], ['fantastic', '🤩', '太棒的'], ['great', '🌟', '很棒的'], ['good', '👍', '好的'], ['nice', '', '好的；不錯的'], ['fun', '🎉', '好玩的'], ['beautiful', '', '美麗的'], ['ugly', '👹', '醜的'], ['big', '', '大的'], ['small', '', '小的'], ['long', '', '長的'], ['short', '', '短的'], ['new', '🆕', '新的'], ['old', '', '舊的；老的'], ['young', '', '年輕的'], ['clean', '🧼', '乾淨的'], ['dirty', '', '髒的'], ['open', '🔓', '打開的'], ['closed', '🔒', '關著的'], ['correct', '✅', '正確的'], ['right', '', '對的'], ['double', '', '兩個一樣的'], ['favourite', '', '最喜歡的']]
+  };
+  addW('actions', [['walk', '🚶', '走路'], ['jump', '🦘', '跳'], ['wave', '👋', '揮手'], ['catch', '🤾', '接住'], ['throw', '', '丟'], ['bounce', '', '彈跳（球）'], ['hit', '', '打'], ['kick', '🦵', '踢'], ['fly', '🕊️', '飛'], ['listen', '🎧', '聽'], ['look', '👀', '看'], ['see', '', '看見'], ['say', '', '說'], ['talk', '', '說話'], ['tell', '', '告訴'], ['ask', '🙋', '問'], ['answer', '', '回答'], ['learn', '', '學習'], ['know', '', '知道'], ['understand', '', '了解'], ['spell', '', '拼字'], ['count', '', '數數'], ['add', '➕', '加'], ['draw', '✏️', '畫'], ['colour', '🖍️', '著色'], ['point', '👉', '指'], ['choose', '', '選擇'], ['complete', '', '完成'], ['find', '🔍', '找到'], ['give', '🎁', '給'], ['hold', '', '拿著'], ['pick up', '', '撿起來'], ['put', '', '放'], ['show', '', '給…看'], ['open', '', '打開'], ['close', '', '關上'], ['start', '🏁', '開始'], ['stop', '🛑', '停止'], ['end', '🔚', '結束'], ['try', '', '試試看'], ['come', '', '來'], ['go', '', '去'], ['sit', '', '坐'], ['stand', '', '站'], ['wear', '', '穿；戴'], ['make', '', '做'], ['play', '', '玩'], ['like', '', '喜歡'], ['love', '❤️', '愛'], ['want', '', '想要'], ['would like', '', '想要（禮貌）'], ['enjoy', '', '享受'], ['live', '', '住'], ['go to bed', '', '上床睡覺'], ['go to sleep', '😪', '去睡覺'], ['take a photo', '📸', '拍照']]);
+  VOCAB.position = {
+    zh: '位置',
+    icon: '📦',
+    w: [['on', '', '在…上面'], ['under', '', '在…下面'], ['in', '', '在…裡面'], ['behind', '', '在…後面'], ['in front of', '', '在…前面'], ['next to', '', '在…旁邊'], ['between', '', '在…中間']]
+  };
+  VOCAB.phrases = {
+    zh: '常用語',
+    icon: '💬',
+    w: [['hello', '', '哈囉'], ['hi', '', '嗨'], ['goodbye', '', '再見'], ['bye', '', '掰掰'], ['see you', '', '待會見'], ['thank you', '', '謝謝你'], ['thanks', '', '謝謝'], ['please', '', '請'], ['sorry', '', '對不起'], ['pardon', '', '請再說一次'], ['yes', '', '是'], ['no', '', '不是'], ['OK', '', '好'], ['well done', '', '做得好'], ['me too', '', '我也是'], ['don\'t worry', '', '別擔心'], ['oh dear', '', '天哪（糟糕）'], ['hooray', '', '萬歲'], ['wow', '', '哇'], ['great', '', '太好了'], ['really', '', '真的嗎'], ['again', '', '再一次'], ['here', '', '這裡'], ['there', '', '那裡'], ['now', '', '現在'], ['very', '', '非常'], ['too', '', '也；太']]
+  };
+  addW('colours', [['gray', '', '灰色（美式）', '#9e9e9e']]);
+  addW('school', [['drawing', '🖼️', '圖畫（素描）'], ['painting', '🎨', '畫作'], ['name', '📛', '名字'], ['thing', '', '東西']]);
+  addW('home', [['sand', '', '沙子']]);
+  addW('actions', [['get', '', '拿到；得到'], ['look at', '👀', '看著'], ['have got', '', '擁有']]);
+  VOCAB.phrases.w.push(['let\'s', '', '我們一起…吧'], ['mine', '', '我的（東西）'], ['yours', '', '你的（東西）'], ['ours', '', '我們的'], ['hers', '', '她的'], ['theirs', '', '他們的'], ['whose', '', '誰的'], ['Miss', '', '小姐（稱呼女老師）'], ['Mr', '', '先生'], ['Mrs', '', '太太'], ['a lot', '', '很多'], ['lots of', '', '很多的'], ['from', '', '從…來'], ['about', '', '關於'], ['not', '', '不'], ['then', '', '然後'], ['those', '', '那些'], ['these', '', '這些']);
+  window.WHERE = [{
+    a: '🐱',
+    an: 'cat',
+    b: '📦',
+    bn: 'box',
+    pos: 'in'
+  }, {
+    a: '🐱',
+    an: 'cat',
+    b: '📦',
+    bn: 'box',
+    pos: 'on'
+  }, {
+    a: '🐶',
+    an: 'dog',
+    b: '🛏️',
+    bn: 'bed',
+    pos: 'under'
+  }, {
+    a: '⚽',
+    an: 'ball',
+    b: '🪑',
+    bn: 'chair',
+    pos: 'under'
+  }, {
+    a: '🐦',
+    an: 'bird',
+    b: '🌳',
+    bn: 'tree',
+    pos: 'behind'
+  }, {
+    a: '🐶',
+    an: 'dog',
+    b: '🌳',
+    bn: 'tree',
+    pos: 'in front of'
+  }, {
+    a: '🐭',
+    an: 'mouse',
+    b: '🧀',
+    bn: 'cheese',
+    pos: 'next to'
+  }, {
+    a: '🐸',
+    an: 'frog',
+    b: '🪨',
+    bn: 'rock',
+    pos: 'on'
+  }, {
+    a: '👧',
+    an: 'girl',
+    b: '🌳',
+    bn: 'tree',
+    pos: 'between'
+  }, {
+    a: '🧸',
+    an: 'teddy bear',
+    b: '🛏️',
+    bn: 'bed',
+    pos: 'on'
+  }, {
+    a: '🐱',
+    an: 'cat',
+    b: '🛋️',
+    bn: 'sofa',
+    pos: 'behind'
+  }, {
+    a: '🐢',
+    an: 'tortoise',
+    b: '🪑',
+    bn: 'chair',
+    pos: 'next to'
+  }, {
+    a: '🍎',
+    an: 'apple',
+    b: '🎒',
+    bn: 'bag',
+    pos: 'in'
+  }, {
+    a: '🦆',
+    an: 'duck',
+    b: '🚗',
+    bn: 'car',
+    pos: 'in front of'
+  }, {
+    a: '🐵',
+    an: 'monkey',
+    b: '🏠',
+    bn: 'house',
+    pos: 'between'
+  }];
+  // 改名避免與 dining room 的 🍽️ 重複
+  VOCAB.actions.w.forEach(function (it) {
+    if (it[0] === 'eat') it[1] = '😋';
+  });
+  L1.push({
+    title: 'In the classroom 在教室',
+    people: [['p1', '🙋‍♂️'], ['p2', '👧📃'], ['p3', '🧑‍🏫'], ['p4', '👧⌨️'], ['p5', '👧🎒'], ['p6', '👦🖍️']],
+    names: [['Mark', 'p1', 'Mark is the boy who is asking a question.'], ['Alice', 'p4', 'Alice is the girl with the keyboard.'], ['Grace', 'p3', 'Grace is the teacher. She is pointing at the board.'], ['Sam', 'p6', 'Sam has got a crayon. He is drawing a picture.'], ['Kim', 'p2', 'Kim is reading a page of her book.']]
+  });
+  L2.push({
+    q: 'The girl\'s name is',
+    audio: 'What\'s your name? I\'m Alice. How do you spell that? A, L, I, C, E.',
+    ans: ['alice']
+  }, {
+    q: 'Her friend\'s name is',
+    audio: 'Who is your friend? His name is Mark. M, A, R, K.',
+    ans: ['mark']
+  }, {
+    q: 'How many lessons have they got today?',
+    audio: 'How many lessons have you got today? We\'ve got five lessons.',
+    ans: ['5', 'five']
+  }, {
+    q: 'How many classmates has she got?',
+    audio: 'How many classmates have you got? I\'ve got sixteen classmates.',
+    ans: ['16', 'sixteen']
+  });
+  L3.push({
+    q: 'Where is Mum?',
+    audio: 'Where is Mum? Is she in the bathroom? No, she\'s in the kitchen. She\'s making dinner.',
+    o: ['🚿', '🍳', '🛌'],
+    a: 1
+  }, {
+    q: 'When is Tom\'s birthday party?',
+    audio: 'Tom, is your birthday party in the morning? No, it\'s in the afternoon.',
+    o: ['🌅', '🌤️', '🌙'],
+    a: 1
+  }, {
+    q: 'How is Ben today?',
+    audio: 'How is Ben today? Is he sad? No, he isn\'t. He\'s very happy!',
+    o: ['😢', '😄', '😠'],
+    a: 1
+  }, {
+    q: 'What does Lucy want?',
+    audio: 'Lucy, do you want some pie? No, thank you. I want some beans, please.',
+    o: ['🥧', '🫘', '🍟'],
+    a: 1
+  }, {
+    q: 'What is Dad wearing?',
+    audio: 'Is Dad wearing his boots? No, he\'s wearing his baseball cap.',
+    o: ['👢', '🧢', '👒'],
+    a: 1
+  }, {
+    q: 'What is Anna\'s hobby?',
+    audio: 'Anna, what\'s your hobby? Do you like music? Yes, but my hobby is skateboarding.',
+    o: ['🎵', '🛹', '🎲'],
+    a: 1
+  }, {
+    q: 'What does Sam want for breakfast?',
+    audio: 'Sam, do you want eggs for breakfast? No, I want bread and milk.',
+    o: ['🥚', '🍞', '🍝'],
+    a: 1
+  }, {
+    q: 'Which is Alice\'s pet?',
+    audio: 'Alice, have you got a pet? Yes, I\'ve got a mouse. It\'s very small.',
+    o: ['🐻', '🐭', '🐝'],
+    a: 1
+  }, {
+    q: 'What is Mark doing?',
+    audio: 'Mark, are you reading a story? No, I\'m listening to music.',
+    o: ['📕', '🎧', '🎲'],
+    a: 1
+  }, {
+    q: 'What can Grace see?',
+    audio: 'Grace, what can you see? Is that a truck? No, it\'s a ship!',
+    o: ['🚚', '🚢', '🚌'],
+    a: 1
+  });
+  L4.push({
+    title: 'My clothes 我的衣服',
+    objs: [['boots', '👢'], ['T-shirt', '👕'], ['trousers', '👖'], ['handbag', '👜'], ['socks', '🧦'], ['cap', '🧢']],
+    inst: [['boots', 'brown', 'Can you see the boots? Colour them brown.'], ['T-shirt', 'green', 'Now colour the T-shirt green.'], ['trousers', 'blue', 'Colour the trousers blue.'], ['handbag', 'pink', 'Look at the handbag. Colour it pink.'], ['socks', 'yellow', 'And the socks? Colour them yellow.']]
+  });
+  RW1.push(['🐝', 'This is a bee.', 1], ['👢', 'These are boots.', 1], ['🚢', 'This is a train.', 0], ['🍳', 'This is a kitchen.', 1], ['🎂', 'This is a birthday cake.', 1], ['🛹', 'This is a skateboard.', 1], ['😢', 'This is a happy face.', 0], ['😠', 'This is an angry face.', 1], ['🌙', 'It is morning.', 0], ['🥧', 'This is a pie.', 1], ['🎲', 'This is a board game.', 1], ['🚚', 'This is a truck.', 1], ['🫘', 'These are beans.', 1], ['🔒', 'The door is open.', 0], ['🎵', 'This is music.', 1], ['⌨️', 'This is a keyboard.', 1], ['🐻', 'This is a bear.', 1], ['🍭', 'This is a burger.', 0], ['❓', 'This is a question.', 1], ['🛝', 'This is a bookshop.', 0]);
+  RW2.push({
+    scene: ['🍳', '🥧', '🥧', '🐱', '🪑', '🪑', '🪑', '🍝'],
+    st: [['There are two pies.', 1], ['There is a cat.', 1], ['There are two chairs.', 0], ['There is a dog in the kitchen.', 0], ['There is some dinner on the table.', 1]]
+  }, {
+    scene: ['🛝', '👦🛹', '👧⚽', '🐝', '🐝', '🌳', '😄'],
+    st: [['A boy has got a skateboard.', 1], ['There are three bees.', 0], ['A girl has got a ball.', 1], ['There is a tree.', 1], ['The children are sad.', 0]]
+  });
+  RW3.push(['bee', '🐝'], ['bear', '🐻'], ['boots', '👢'], ['pie', '🥧'], ['ship', '🚢'], ['truck', '🚚'], ['kitchen', '🍳'], ['music', '🎵'], ['song', '🎶'], ['story', '📕'], ['bat', '🏏'], ['happy', '😄'], ['sad', '😢'], ['angry', '😠'], ['night', '🌙'], ['morning', '🌅'], ['wave', '👋'], ['walk', '🚶'], ['question', '❓'], ['page', '📃'], ['shop', '🏪'], ['lunch', '🥪'], ['bean', '🫘'], ['pea', '🫛']);
+  RW4.push({
+    title: 'My home 我的家',
+    text: 'I live in a small {apartment} with my family. In the {kitchen} my mum makes {breakfast}. We eat in the {dining room}. In the evening we watch TV in the {living room}.',
+    bank: [['apartment', '🏢'], ['kitchen', '🍳'], ['breakfast', '🥞'], ['dining room', '🍽️'], ['living room', '📺'], ['bathroom', '🚿'], ['playground', '🛝'], ['ship', '🚢']]
+  }, {
+    title: 'My school 我的學校',
+    text: 'This is my {classroom}. My teacher writes on the {board}. We read {stories} and sing {songs}. After lunch we play on the {playground}. My favourite {lesson} is English!',
+    bank: [['classroom', '🏫'], ['board', '🧑‍🏫'], ['stories', '📕'], ['songs', '🎶'], ['playground', '🛝'], ['lesson', '📚'], ['kitchen', '🍳'], ['boots', '👢']]
+  });
+  RW5.push({
+    scene: ['🧒😄', '🎂'],
+    q: 'Is the child happy or sad?',
+    pre: '',
+    ans: ['happy']
+  }, {
+    scene: ['🌙', '😴'],
+    q: 'When is it?',
+    pre: 'at',
+    ans: ['night']
+  }, {
+    scene: ['👧🛹'],
+    q: 'What is the girl riding?',
+    pre: 'a',
+    ans: ['skateboard']
+  }, {
+    scene: ['👨🚚'],
+    q: 'What is the man driving?',
+    pre: 'a',
+    ans: ['truck', 'lorry']
+  }, {
+    scene: ['🐝', '🐝', '🐝', '🌸'],
+    q: 'How many bees are there?',
+    pre: '',
+    ans: ['3', 'three']
+  }, {
+    scene: ['👦🎧', '🎵'],
+    q: 'What is the boy listening to?',
+    pre: '',
+    ans: ['music']
+  }, {
+    scene: ['👩🥧'],
+    q: 'What is the woman making?',
+    pre: 'a',
+    ans: ['pie']
+  }, {
+    scene: ['🧒👢'],
+    q: 'What is the child wearing?',
+    pre: '',
+    ans: ['boots']
   });
 })();
 var PARTS = {
@@ -3877,6 +4512,83 @@ R.colour = function (d) {
     }
   };
 };
+var POS_ZH = {
+  'on': '在…上面',
+  'under': '在…下面',
+  'in': '在…裡面',
+  'behind': '在…後面',
+  'in front of': '在…前面',
+  'next to': '在…旁邊',
+  'between': '在…中間'
+};
+R.where = function (d) {
+  var choices = shuffle([d.pos].concat(_toConsumableArray(sample(Object.keys(POS_ZH).filter(function (p) {
+    return p !== d.pos;
+  }), 3))));
+  var sel = null;
+  var q = 'Where is the ' + d.an + '?',
+    ans = d.pos === 'between' ? 'It\'s between the ' + d.bn + 's.' : 'It\'s ' + d.pos + ' the ' + d.bn + '.';
+  var stage = h('div', {
+    class: 'wstage'
+  }, d.pos === 'between' ? [h('span', {
+    class: 'wb wl'
+  }, d.b), h('span', {
+    class: 'wb wr'
+  }, d.b)] : h('span', {
+    class: 'wb'
+  }, d.b), h('span', {
+    class: 'wa p-' + d.pos.replace(/ /g, '-')
+  }, d.a));
+  var btns = choices.map(function (p, i) {
+    return h('button', {
+      class: 'opt wopt',
+      onclick: function onclick() {
+        sel = i;
+        say(p);
+        btns.forEach(function (b, j) {
+          return b.classList.toggle('sel', j === i);
+        });
+      }
+    }, p, h('small', {
+      class: 'zh'
+    }, POS_ZH[p]));
+  });
+  return {
+    el: h('div', {}, h('div', {
+      class: 'qtext'
+    }, q, ' ', h('button', {
+      class: 'mini',
+      onclick: function onclick() {
+        return say(q);
+      }
+    }, '🔊')), stage, h('div', {
+      class: 'opts'
+    }, btns)),
+    autoplay: q,
+    grade(show) {
+      var ok = sel != null && choices[sel] === d.pos;
+      if (show) {
+        btns.forEach(function (b, j) {
+          if (choices[j] === d.pos) b.classList.add('right');else if (j === sel) b.classList.add('wrong');
+        });
+        setTimeout(function () {
+          if (app.contains(stage)) say(ans);
+        }, 350);
+      }
+      return {
+        got: ok ? 1 : 0,
+        total: 1,
+        review: [{
+          q: q,
+          your: sel == null ? '（未作答）' : choices[sel],
+          correct: d.pos,
+          ok,
+          hw: d.pos
+        }]
+      };
+    }
+  };
+};
 R.hearpick = function (d) {
   var opts = shuffle([d.it].concat(_toConsumableArray(d.others)));
   var sel = null;
@@ -3894,7 +4606,7 @@ R.hearpick = function (d) {
   return {
     el: h('div', {}, audioBar(d.it[0]), h('div', {
       class: 'qtext zh'
-    }, '聽到哪一個？點選正確的圖'), h('div', {
+    }, d.it[1] || d.it[3] ? '聽到哪一個？點選正確的圖' : '聽到哪一個？點選正確的意思'), h('div', {
       class: 'opts'
     }, btns)),
     autoplay: d.it[0],
@@ -4068,7 +4780,7 @@ function collectHW(review) {
     if (v.ok || !v.hw) return;
     var disp = (wordInfo(v.hw) || [v.hw])[0];
     var k = disp.toLowerCase();
-    if (!/^[a-z][a-z \-]*$/i.test(disp)) return;
+    if (!/^[a-z][a-z \-'’]*$/i.test(disp)) return;
     if (o.done[k]) {
       delete o.done[k];
     }
@@ -4274,19 +4986,39 @@ function itemsFor(part, n) {
   }
 }
 function vocabQuiz(catKey) {
-  var pool = catKey === 'all' ? Object.values(VOCAB).filter(function (c, i) {
-    return Object.keys(VOCAB)[i] !== 'numbers' && Object.keys(VOCAB)[i] !== 'colours';
-  }).flatMap(function (c) {
-    return c.w;
+  if (catKey === 'position') {
+    var _items = sample(WHERE, Math.min(12, WHERE.length)).map(function (d) {
+      return {
+        type: 'where',
+        d
+      };
+    });
+    return startSession('單字小測驗 位置', _items, 'practice', function () {
+      return showVocab(catKey);
+    }, 'v:' + catKey);
+  }
+  var keyOf = function keyOf(x) {
+    return x[1] || x[3] || 'zh:' + x[2];
+  };
+  var pool = catKey === 'all' ? Object.keys(VOCAB).filter(function (k) {
+    return !['numbers', 'colours', 'phrases', 'position'].includes(k);
+  }).flatMap(function (k) {
+    return VOCAB[k].w;
+  }).filter(function (x) {
+    return x[1];
   }) : VOCAB[catKey].w;
   var items = sample(pool, Math.min(15, pool.length)).map(function (it) {
+    var same = pool.filter(function (x) {
+      return x !== it && x[0] !== it[0] && keyOf(x) !== keyOf(it) && !!x[1] === !!it[1];
+    });
+    var alt = same.length >= 3 ? same : pool.filter(function (x) {
+      return x !== it && x[0] !== it[0] && keyOf(x) !== keyOf(it);
+    });
     return {
       type: 'hearpick',
       d: {
         it,
-        others: sample(pool.filter(function (x) {
-          return x !== it && x[0] !== it[0] && x[1] + (x[3] || '') !== it[1] + (it[3] || '');
-        }), 3)
+        others: sample(alt, 3)
       }
     };
   });
@@ -4420,7 +5152,7 @@ function startSession(title, items, mode, back, key) {
     if (timed) run = runScript(timed, statusEl, function () {
       run = null;
       if (app.contains(btn) && !checked && !advanced) btn.click();
-    });else if (r.autoplay && (it.part || '').startsWith('L') || it.type === 'hearpick' || it.type === 'dictate') setTimeout(function () {
+    });else if (r.autoplay && (it.part || '').startsWith('L') || it.type === 'hearpick' || it.type === 'dictate' || it.type === 'where') setTimeout(function () {
       return say(r.autoplay);
     }, 250);
   }
@@ -4834,9 +5566,9 @@ function showVocab(cat) {
       class: 'e'
     }, pic(it)), h('div', {
       class: 'w'
-    }, it[0]), h('div', {
+    }, it[0]), it[1] || it[3] ? h('div', {
       class: 'z'
-    }, it[2]));
+    }, it[2]) : null);
     return el;
   })));
 }
